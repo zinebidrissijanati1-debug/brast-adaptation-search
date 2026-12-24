@@ -1,0 +1,27 @@
+{
+  "title": "Code and results for: Backbone choice and ensembling, not automated adaptation search, improve cross-cohort breast ultrasound classification",
+  "description": "Google Colab notebooks, per-image predictions, search logs and analysis scripts for a leave-one-dataset-out evaluation of automated adaptation search for benign-versus-malignant breast ultrasound classification on three public cohorts (BUS-BRA, BUSI-WHU, BUSI). Includes the leakage-free search inside each training partition, fixed baselines (ResNet-18, EfficientNet-B0, ConvNeXt-Tiny), repeated and random searches, lesion-box perturbation, cost measurements, a pre-specified pathology-aware input experiment with its time-stamped analysis plan, and the scripts that compute every table and figure of the article.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "mit",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Idrissi Janati, Zineb",
+      "affiliation": "LIASSE, National School of Applied Sciences of Fez (ENSAF), Sidi Mohamed Ben Abdellah University, Fez, Morocco"
+    },
+    {
+      "name": "El Fadili, Hakim",
+      "affiliation": "LIASSE, National School of Applied Sciences of Fez (ENSAF), Sidi Mohamed Ben Abdellah University, Fez, Morocco"
+    }
+  ],
+  "keywords": [
+    "breast ultrasound",
+    "deep learning",
+    "external validation",
+    "domain shift",
+    "neural architecture search",
+    "transfer learning",
+    "ensembles"
+  ]
+}

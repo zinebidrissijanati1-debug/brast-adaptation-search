@@ -1,0 +1,212 @@
+[
+  {
+    "cfg": {
+      "backbone": "efficientnet_b1",
+      "freeze_frac": 0.0,
+      "n_scales": 3,
+      "adapter": "dilated",
+      "head_hidden": 256,
+      "dropout": 0.5,
+      "backbone_lr_mult": 1.0
+    },
+    "fold_summary": {
+      "accuracy_mean": 0.8576315928058841,
+      "accuracy_std": 0.018037904219133528,
+      "auroc_mean": 0.9226377994138293,
+      "auroc_std": 0.001645564951675906,
+      "f1_mean": 0.7959778437410417,
+      "f1_std": 0.012392917986556586,
+      "sensitivity_malignant_mean": 0.8531183484149455,
+      "sensitivity_malignant_std": 0.027946918363089067,
+      "specificity_benign_mean": 0.859429742822183,
+      "specificity_benign_std": 0.03906561343776826,
+      "ece_mean": 0.03425980483492216,
+      "ece_std": 0.005412851831352159
+    },
+    "flops": 6344362,
+    "params": 6344362,
+    "proxy_score": 0.926692731473254,
+    "mo_terms": {
+      "accuracy": 0.7218308715792312,
+      "sensitivity": 1.0,
+      "calibration": 1.0,
+      "efficiency": 0.867899826020727
+    },
+    "mo_normalized": 0.8614027188289956
+  },
+  {
+    "cfg": {
+      "backbone": "convnext_tiny",
+      "freeze_frac": 0.0,
+      "n_scales": 3,
+      "adapter": "dilated",
+      "head_hidden": 256,
+      "dropout": 0.1,
+      "backbone_lr_mult": 0.3
+    },
+    "fold_summary": {
+      "accuracy_mean": 0.8735217870397697,
+      "accuracy_std": 0.00905086904738942,
+      "auroc_mean": 0.9329702434480037,
+      "auroc_std": 0.0029154631676280855,
+      "f1_mean": 0.8051460905545836,
+      "f1_std": 0.011734050851595504,
+      "sensitivity_malignant_mean": 0.8081014528017715,
+      "sensitivity_malignant_std": 0.04981691932419229,
+      "specificity_benign_mean": 0.9055832061067344,
+      "specificity_benign_std": 0.021686050981670438,
+      "ece_mean": 0.0404809887210528,
+      "ece_std": 0.0046544115583208616
+    },
+    "flops": 28952354,
+    "params": 28952354,
+    "proxy_score": 0.9415674426870446,
+    "mo_terms": {
+      "accuracy": 1.0,
+      "sensitivity": 0.5824552726746127,
+      "calibration": 0.7869488564205551,
+      "efficiency": 0.0
+    },
+    "mo_normalized": 0.774071026126972
+  },
+  {
+    "cfg": {
+      "backbone": "convnext_tiny",
+      "freeze_frac": 0.6,
+      "n_scales": 3,
+      "adapter": "dilated",
+      "head_hidden": 128,
+      "dropout": 0.5,
+      "backbone_lr_mult": 0.3
+    },
+    "fold_summary": {
+      "accuracy_mean": 0.8568614004688757,
+      "accuracy_std": 0.008089612756687795,
+      "auroc_mean": 0.9198455034984061,
+      "auroc_std": 0.0045751928187849344,
+      "f1_mean": 0.7823546463496237,
+      "f1_std": 0.0034232449551508874,
+      "sensitivity_malignant_mean": 0.7937890709814223,
+      "sensitivity_malignant_std": 0.018838047982641663,
+      "specificity_benign_mean": 0.886525091792847,
+      "specificity_benign_std": 0.020075811331313146,
+      "ece_mean": 0.04231960947314898,
+      "ece_std": 0.0009695683660978557
+    },
+    "flops": 22421570,
+    "params": 22421570,
+    "proxy_score": 0.928025590901013,
+    "mo_terms": {
+      "accuracy": 0.708348108061772,
+      "sensitivity": 0.44970379163277746,
+      "calibration": 0.7239833082205926,
+      "efficiency": 0.25071073527356824
+    },
+    "mo_normalized": 0.6071489844747493
+  },
+  {
+    "cfg": {
+      "backbone": "mobilenetv3_large_100",
+      "freeze_frac": 0.6,
+      "n_scales": 1,
+      "adapter": "se",
+      "head_hidden": 128,
+      "dropout": 0.3,
+      "backbone_lr_mult": 1.0
+    },
+    "fold_summary": {
+      "accuracy_mean": 0.8409848341494204,
+      "accuracy_std": 0.012664417707748628,
+      "auroc_mean": 0.9097661377422557,
+      "auroc_std": 0.002938442774373455,
+      "f1_mean": 0.7576973175134384,
+      "f1_std": 0.010511199131549362,
+      "sensitivity_malignant_mean": 0.7663101645316099,
+      "sensitivity_malignant_std": 0.005416554905643111,
+      "specificity_benign_mean": 0.8766358787315545,
+      "specificity_benign_std": 0.019349125444199148,
+      "ece_mean": 0.04583937178055445,
+      "ece_std": 0.0024248095966118194
+    },
+    "flops": 3134754,
+    "params": 3134754,
+    "proxy_score": 0.9251643859960903,
+    "mo_terms": {
+      "accuracy": 0.4304175459557671,
+      "sensitivity": 0.19482898641788854,
+      "calibration": 0.6034452565496967,
+      "efficiency": 0.9911136976814536
+    },
+    "mo_normalized": 0.4359814395714405
+  },
+  {
+    "cfg": {
+      "backbone": "mobilenetv3_large_100",
+      "freeze_frac": 0.6,
+      "n_scales": 1,
+      "adapter": "identity",
+      "head_hidden": 128,
+      "dropout": 0.3,
+      "backbone_lr_mult": 0.3
+    },
+    "fold_summary": {
+      "accuracy_mean": 0.8163975679573073,
+      "accuracy_std": 0.0044063167442819195,
+      "auroc_mean": 0.8959364194750651,
+      "auroc_std": 0.0018038148173316324,
+      "f1_mean": 0.7378640133808408,
+      "f1_std": 0.00705924935819289,
+      "sensitivity_malignant_mean": 0.7983022088604489,
+      "sensitivity_malignant_std": 0.00935369563710428,
+      "specificity_benign_mean": 0.8252538555567789,
+      "specificity_benign_std": 0.01067017363525467,
+      "ece_mean": 0.03869202981392542,
+      "ece_std": 0.0020659953741960957
+    },
+    "flops": 2903274,
+    "params": 2903274,
+    "proxy_score": 0.9229251821574551,
+    "mo_terms": {
+      "accuracy": 0.0,
+      "sensitivity": 0.49156445082333655,
+      "calibration": 0.8482136812443039,
+      "efficiency": 1.0
+    },
+    "mo_normalized": 0.3647554153449877
+  },
+  {
+    "cfg": {
+      "backbone": "efficientnet_b1",
+      "freeze_frac": 0.6,
+      "n_scales": 3,
+      "adapter": "dilated",
+      "head_hidden": 256,
+      "dropout": 0.1,
+      "backbone_lr_mult": 1.0
+    },
+    "fold_summary": {
+      "accuracy_mean": 0.8377940528744228,
+      "accuracy_std": 0.010211402201328173,
+      "auroc_mean": 0.9024444301420504,
+      "auroc_std": 0.006194383571172257,
+      "f1_mean": 0.7481725896646144,
+      "f1_std": 0.017665684235582766,
+      "sensitivity_malignant_mean": 0.7453049989289324,
+      "sensitivity_malignant_std": 0.03735249901719045,
+      "specificity_benign_mean": 0.8812048636152273,
+      "specificity_benign_std": 0.026447571605579,
+      "ece_mean": 0.06346022958556811,
+      "ece_std": 0.013124428547650004
+    },
+    "flops": 5555838,
+    "params": 5555838,
+    "proxy_score": 0.9258752443575616,
+    "mo_terms": {
+      "accuracy": 0.37456065502144165,
+      "sensitivity": 0.0,
+      "calibration": 0.0,
+      "efficiency": 0.8981705303987704
+    },
+    "mo_normalized": 0.23687731840988707
+  }
+]

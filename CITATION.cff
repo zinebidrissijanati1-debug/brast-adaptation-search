@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the article and this archive."
+title: "Code and results for: Backbone choice and ensembling, not automated adaptation search, improve cross-cohort breast ultrasound classification"
+type: software
+license: MIT
+authors:
+  - family-names: "Idrissi Janati"
+    given-names: "Zineb"
+    affiliation: "LIASSE, National School of Applied Sciences of Fez (ENSAF), Sidi Mohamed Ben Abdellah University, Fez, Morocco"
+  - family-names: "El Fadili"
+    given-names: "Hakim"
+    affiliation: "LIASSE, National School of Applied Sciences of Fez (ENSAF), Sidi Mohamed Ben Abdellah University, Fez, Morocco"
+keywords:
+  - breast ultrasound
+  - external validation
+  - domain shift
+  - neural architecture search
+  - transfer learning

@@ -1,0 +1,2882 @@
+[
+  {
+    "synflow": 125.74387180514168,
+    "snip": 122.90644577491912,
+    "naswot": 433.20330810546875,
+    "flops": 294503776,
+    "params": 1864374,
+    "cfg": {
+      "width_mult": 1.25,
+      "stages": [
+        {
+          "kernel": 5,
+          "dilation": 1,
+          "se": false,
+          "expansion": 6,
+          "depth": 3
+        },
+        {
+          "kernel": 5,
+          "dilation": 2,
+          "se": false,
+          "expansion": 3,
+          "depth": 1
+        },
+        {
+          "kernel": 3,
+          "dilation": 2,
+          "se": true,
+          "expansion": 2,
+          "depth": 1
+        },
+        {
+          "kernel": 3,
+          "dilation": 1,
+          "se": true,
+          "expansion": 6,
+          "depth": 2
+        },
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": false,
+          "expansion": 6,
+          "depth": 3
+        }
+      ]
+    },
+    "combined_rank_score": 0.9548022598870056
+  },
+  {
+    "synflow": 120.11972841385796,
+    "snip": 127.92132304245388,
+    "naswot": 432.7776794433594,
+    "flops": 300434848,
+    "params": 1111546,
+    "cfg": {
+      "width_mult": 1.25,
+      "stages": [
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": false,
+          "expansion": 6,
+          "depth": 2
+        },
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": false,
+          "expansion": 4,
+          "depth": 3
+        },
+        {
+          "kernel": 5,
+          "dilation": 2,
+          "se": false,
+          "expansion": 3,
+          "depth": 1
+        },
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": false,
+          "expansion": 2,
+          "depth": 2
+        },
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": false,
+          "expansion": 4,
+          "depth": 3
+        }
+      ]
+    },
+    "combined_rank_score": 0.9039548022598871
+  },
+  {
+    "synflow": 120.00857848035957,
+    "snip": 130.73968887205046,
+    "naswot": 429.52166748046875,
+    "flops": 261380928,
+    "params": 940006,
+    "cfg": {
+      "width_mult": 1.25,
+      "stages": [
+        {
+          "kernel": 3,
+          "dilation": 2,
+          "se": true,
+          "expansion": 6,
+          "depth": 3
+        },
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": true,
+          "expansion": 4,
+          "depth": 2
+        },
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": true,
+          "expansion": 4,
+          "depth": 2
+        },
+        {
+          "kernel": 3,
+          "dilation": 1,
+          "se": false,
+          "expansion": 4,
+          "depth": 1
+        },
+        {
+          "kernel": 7,
+          "dilation": 1,
+          "se": false,
+          "expansion": 3,
+          "depth": 3
+        }
+      ]
+    },
+    "combined_rank_score": 0.9039548022598869
+  },
+  {
+    "synflow": 119.83285746324691,
+    "snip": 136.70208305708366,
+    "naswot": 427.9064636230469,
+    "flops": 235540032,
+    "params": 1275452,
+    "cfg": {
+      "width_mult": 1.25,
+      "stages": [
+        {
+          "kernel": 5,
+          "dilation": 2,
+          "se": true,
+          "expansion": 6,
+          "depth": 2
+        },
+        {
+          "kernel": 3,
+          "dilation": 1,
+          "se": true,
+          "expansion": 4,
+          "depth": 3
+        },
+        {
+          "kernel": 5,
+          "dilation": 1,
+          "se": false,
+          "expansion": 3,
+          "depth": 3
+        },
+        {
+          "kernel": 7,
+          "dilation": 1,
+          "se": true,
+          "expansion": 2,
+          "depth": 1
+        },
+        {
+          "kernel": 5,
+          "dilation": 2,
+          "se": true,
+          "expansion": 3,
+          "depth": 3
+        }
+      ]
+    },
+    "combined_rank_score": 0.9039548022598869
+  },
+  {
+    "synflow": 118.17010177298653,
+    "snip": 152.16843610479555,
+    "naswot": 424.89276123046875,
+    "flops": 263289920,
+    "params": 866182,
+    "cfg": {
+      "width_mult": 1.25,
+      "stages": [
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": false,
+          "expansion": 4,
+          "depth": 3
+        },
+        {
+          "kernel": 3,
+          "dilation": 1,
+          "se": true,
+          "expansion": 2,
+          "depth": 1
+        },
+        {
+          "kernel": 7,
+          "dilation": 1,
+          "se": true,
+          "expansion": 4,
+          "depth": 3
+        },
+        {
+          "kernel": 3,
+          "dilation": 2,
+          "se": false,
+          "expansion": 4,
+          "depth": 3
+        },
+        {
+          "kernel": 5,
+          "dilation": 2,
+          "se": false,
+          "expansion": 2,
+          "depth": 3
+        }
+      ]
+    },
+    "combined_rank_score": 0.887005649717514
+  },
+  {
+    "synflow": 121.92207519286603,
+    "snip": 122.01407943174854,
+    "naswot": 424.8019714355469,
+    "flops": 236113984,
+    "params": 751510,
+    "cfg": {
+      "width_mult": 1.25,
+      "stages": [
+        {
+          "kernel": 5,
+          "dilation": 1,
+          "se": false,
+          "expansion": 4,
+          "depth": 3
+        },
+        {
+          "kernel": 3,
+          "dilation": 1,
+          "se": false,
+          "expansion": 4,
+          "depth": 3
+        },
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": true,
+          "expansion": 4,
+          "depth": 2
+        },
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": false,
+          "expansion": 2,
+          "depth": 3
+        },
+        {
+          "kernel": 7,
+          "dilation": 1,
+          "se": true,
+          "expansion": 6,
+          "depth": 1
+        }
+      ]
+    },
+    "combined_rank_score": 0.887005649717514
+  },
+  {
+    "synflow": 123.20331283482665,
+    "snip": 104.44017376682314,
+    "naswot": 414.32440185546875,
+    "flops": 144222432,
+    "params": 1079200,
+    "cfg": {
+      "width_mult": 1.25,
+      "stages": [
+        {
+          "kernel": 5,
+          "dilation": 2,
+          "se": true,
+          "expansion": 2,
+          "depth": 3
+        },
+        {
+          "kernel": 3,
+          "dilation": 1,
+          "se": true,
+          "expansion": 3,
+          "depth": 3
+        },
+        {
+          "kernel": 3,
+          "dilation": 2,
+          "se": false,
+          "expansion": 2,
+          "depth": 2
+        },
+        {
+          "kernel": 3,
+          "dilation": 2,
+          "se": false,
+          "expansion": 2,
+          "depth": 2
+        },
+        {
+          "kernel": 3,
+          "dilation": 2,
+          "se": true,
+          "expansion": 4,
+          "depth": 2
+        }
+      ]
+    },
+    "combined_rank_score": 0.8192090395480226
+  },
+  {
+    "synflow": 121.78406127846392,
+    "snip": 96.8971117598121,
+    "naswot": 415.29180908203125,
+    "flops": 211195008,
+    "params": 597208,
+    "cfg": {
+      "width_mult": 1.25,
+      "stages": [
+        {
+          "kernel": 7,
+          "dilation": 1,
+          "se": true,
+          "expansion": 3,
+          "depth": 3
+        },
+        {
+          "kernel": 3,
+          "dilation": 1,
+          "se": false,
+          "expansion": 3,
+          "depth": 1
+        },
+        {
+          "kernel": 3,
+          "dilation": 1,
+          "se": false,
+          "expansion": 3,
+          "depth": 2
+        },
+        {
+          "kernel": 7,
+          "dilation": 1,
+          "se": false,
+          "expansion": 6,
+          "depth": 3
+        },
+        {
+          "kernel": 5,
+          "dilation": 2,
+          "se": false,
+          "expansion": 2,
+          "depth": 1
+        }
+      ]
+    },
+    "combined_rank_score": 0.8135593220338982
+  },
+  {
+    "synflow": 105.76989149145084,
+    "snip": 123.52254397543584,
+    "naswot": 427.5684814453125,
+    "flops": 207019488,
+    "params": 2053546,
+    "cfg": {
+      "width_mult": 1.0,
+      "stages": [
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": false,
+          "expansion": 4,
+          "depth": 3
+        },
+        {
+          "kernel": 5,
+          "dilation": 2,
+          "se": false,
+          "expansion": 6,
+          "depth": 3
+        },
+        {
+          "kernel": 5,
+          "dilation": 2,
+          "se": true,
+          "expansion": 6,
+          "depth": 2
+        },
+        {
+          "kernel": 5,
+          "dilation": 1,
+          "se": false,
+          "expansion": 6,
+          "depth": 1
+        },
+        {
+          "kernel": 5,
+          "dilation": 1,
+          "se": true,
+          "expansion": 6,
+          "depth": 3
+        }
+      ]
+    },
+    "combined_rank_score": 0.7514124293785311
+  },
+  {
+    "synflow": 125.13892726418271,
+    "snip": 87.45598625994899,
+    "naswot": 408.9170837402344,
+    "flops": 134263008,
+    "params": 943650,
+    "cfg": {
+      "width_mult": 1.25,
+      "stages": [
+        {
+          "kernel": 5,
+          "dilation": 1,
+          "se": false,
+          "expansion": 6,
+          "depth": 1
+        },
+        {
+          "kernel": 5,
+          "dilation": 1,
+          "se": false,
+          "expansion": 2,
+          "depth": 1
+        },
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": true,
+          "expansion": 3,
+          "depth": 2
+        },
+        {
+          "kernel": 5,
+          "dilation": 2,
+          "se": true,
+          "expansion": 6,
+          "depth": 2
+        },
+        {
+          "kernel": 7,
+          "dilation": 1,
+          "se": true,
+          "expansion": 2,
+          "depth": 2
+        }
+      ]
+    },
+    "combined_rank_score": 0.751412429378531
+  },
+  {
+    "synflow": 120.18865795790043,
+    "snip": 76.72901073624962,
+    "naswot": 417.5814514160156,
+    "flops": 188850528,
+    "params": 746890,
+    "cfg": {
+      "width_mult": 1.25,
+      "stages": [
+        {
+          "kernel": 5,
+          "dilation": 1,
+          "se": false,
+          "expansion": 4,
+          "depth": 3
+        },
+        {
+          "kernel": 7,
+          "dilation": 1,
+          "se": false,
+          "expansion": 2,
+          "depth": 2
+        },
+        {
+          "kernel": 5,
+          "dilation": 1,
+          "se": true,
+          "expansion": 3,
+          "depth": 1
+        },
+        {
+          "kernel": 5,
+          "dilation": 2,
+          "se": true,
+          "expansion": 3,
+          "depth": 1
+        },
+        {
+          "kernel": 3,
+          "dilation": 2,
+          "se": true,
+          "expansion": 3,
+          "depth": 2
+        }
+      ]
+    },
+    "combined_rank_score": 0.7401129943502824
+  },
+  {
+    "synflow": 120.50747897074325,
+    "snip": 79.37853739236016,
+    "naswot": 412.89666748046875,
+    "flops": 164726624,
+    "params": 453166,
+    "cfg": {
+      "width_mult": 1.25,
+      "stages": [
+        {
+          "kernel": 3,
+          "dilation": 1,
+          "se": true,
+          "expansion": 3,
+          "depth": 2
+        },
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": false,
+          "expansion": 3,
+          "depth": 3
+        },
+        {
+          "kernel": 5,
+          "dilation": 2,
+          "se": true,
+          "expansion": 6,
+          "depth": 3
+        },
+        {
+          "kernel": 5,
+          "dilation": 1,
+          "se": false,
+          "expansion": 3,
+          "depth": 1
+        },
+        {
+          "kernel": 5,
+          "dilation": 1,
+          "se": false,
+          "expansion": 3,
+          "depth": 1
+        }
+      ]
+    },
+    "combined_rank_score": 0.728813559322034
+  },
+  {
+    "synflow": 109.055878125655,
+    "snip": 95.34690100194712,
+    "naswot": 424.0537109375,
+    "flops": 159081056,
+    "params": 443738,
+    "cfg": {
+      "width_mult": 1.0,
+      "stages": [
+        {
+          "kernel": 5,
+          "dilation": 2,
+          "se": true,
+          "expansion": 6,
+          "depth": 3
+        },
+        {
+          "kernel": 3,
+          "dilation": 2,
+          "se": true,
+          "expansion": 4,
+          "depth": 3
+        },
+        {
+          "kernel": 5,
+          "dilation": 2,
+          "se": false,
+          "expansion": 6,
+          "depth": 1
+        },
+        {
+          "kernel": 3,
+          "dilation": 1,
+          "se": false,
+          "expansion": 6,
+          "depth": 1
+        },
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": false,
+          "expansion": 2,
+          "depth": 3
+        }
+      ]
+    },
+    "combined_rank_score": 0.7231638418079096
+  },
+  {
+    "synflow": 107.76358039106708,
+    "snip": 119.7677091290534,
+    "naswot": 413.3760681152344,
+    "flops": 126747904,
+    "params": 897290,
+    "cfg": {
+      "width_mult": 1.0,
+      "stages": [
+        {
+          "kernel": 5,
+          "dilation": 1,
+          "se": true,
+          "expansion": 3,
+          "depth": 3
+        },
+        {
+          "kernel": 3,
+          "dilation": 1,
+          "se": true,
+          "expansion": 6,
+          "depth": 3
+        },
+        {
+          "kernel": 7,
+          "dilation": 1,
+          "se": false,
+          "expansion": 3,
+          "depth": 1
+        },
+        {
+          "kernel": 5,
+          "dilation": 1,
+          "se": false,
+          "expansion": 4,
+          "depth": 2
+        },
+        {
+          "kernel": 7,
+          "dilation": 1,
+          "se": true,
+          "expansion": 3,
+          "depth": 3
+        }
+      ]
+    },
+    "combined_rank_score": 0.711864406779661
+  },
+  {
+    "synflow": 120.8335910781625,
+    "snip": 68.44165703376348,
+    "naswot": 417.98358154296875,
+    "flops": 180491584,
+    "params": 566006,
+    "cfg": {
+      "width_mult": 1.25,
+      "stages": [
+        {
+          "kernel": 5,
+          "dilation": 2,
+          "se": true,
+          "expansion": 6,
+          "depth": 2
+        },
+        {
+          "kernel": 3,
+          "dilation": 2,
+          "se": true,
+          "expansion": 2,
+          "depth": 1
+        },
+        {
+          "kernel": 5,
+          "dilation": 2,
+          "se": true,
+          "expansion": 4,
+          "depth": 1
+        },
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": true,
+          "expansion": 2,
+          "depth": 3
+        },
+        {
+          "kernel": 7,
+          "dilation": 1,
+          "se": true,
+          "expansion": 4,
+          "depth": 1
+        }
+      ]
+    },
+    "combined_rank_score": 0.7005649717514124
+  },
+  {
+    "synflow": 117.46340364062053,
+    "snip": 92.07600060314871,
+    "naswot": 408.7219543457031,
+    "flops": 138859424,
+    "params": 1858518,
+    "cfg": {
+      "width_mult": 1.25,
+      "stages": [
+        {
+          "kernel": 3,
+          "dilation": 2,
+          "se": false,
+          "expansion": 2,
+          "depth": 2
+        },
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": false,
+          "expansion": 3,
+          "depth": 3
+        },
+        {
+          "kernel": 5,
+          "dilation": 1,
+          "se": false,
+          "expansion": 3,
+          "depth": 1
+        },
+        {
+          "kernel": 3,
+          "dilation": 1,
+          "se": true,
+          "expansion": 2,
+          "depth": 2
+        },
+        {
+          "kernel": 5,
+          "dilation": 1,
+          "se": true,
+          "expansion": 6,
+          "depth": 2
+        }
+      ]
+    },
+    "combined_rank_score": 0.6666666666666666
+  },
+  {
+    "synflow": 106.99758577511238,
+    "snip": 106.49050065987831,
+    "naswot": 412.3299560546875,
+    "flops": 159664608,
+    "params": 1005854,
+    "cfg": {
+      "width_mult": 1.0,
+      "stages": [
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": false,
+          "expansion": 6,
+          "depth": 2
+        },
+        {
+          "kernel": 5,
+          "dilation": 2,
+          "se": true,
+          "expansion": 2,
+          "depth": 1
+        },
+        {
+          "kernel": 5,
+          "dilation": 2,
+          "se": true,
+          "expansion": 4,
+          "depth": 3
+        },
+        {
+          "kernel": 5,
+          "dilation": 1,
+          "se": true,
+          "expansion": 2,
+          "depth": 2
+        },
+        {
+          "kernel": 5,
+          "dilation": 2,
+          "se": false,
+          "expansion": 6,
+          "depth": 3
+        }
+      ]
+    },
+    "combined_rank_score": 0.6610169491525424
+  },
+  {
+    "synflow": 123.30794984938984,
+    "snip": 78.87063336351275,
+    "naswot": 400.8707275390625,
+    "flops": 113604416,
+    "params": 819172,
+    "cfg": {
+      "width_mult": 1.25,
+      "stages": [
+        {
+          "kernel": 3,
+          "dilation": 1,
+          "se": true,
+          "expansion": 3,
+          "depth": 1
+        },
+        {
+          "kernel": 3,
+          "dilation": 1,
+          "se": false,
+          "expansion": 6,
+          "depth": 1
+        },
+        {
+          "kernel": 3,
+          "dilation": 1,
+          "se": false,
+          "expansion": 3,
+          "depth": 3
+        },
+        {
+          "kernel": 7,
+          "dilation": 1,
+          "se": false,
+          "expansion": 6,
+          "depth": 1
+        },
+        {
+          "kernel": 5,
+          "dilation": 2,
+          "se": false,
+          "expansion": 3,
+          "depth": 3
+        }
+      ]
+    },
+    "combined_rank_score": 0.6440677966101696
+  },
+  {
+    "synflow": 93.57353932271508,
+    "snip": 98.3007681920426,
+    "naswot": 425.24322509765625,
+    "flops": 152389312,
+    "params": 258764,
+    "cfg": {
+      "width_mult": 0.75,
+      "stages": [
+        {
+          "kernel": 5,
+          "dilation": 1,
+          "se": false,
+          "expansion": 6,
+          "depth": 3
+        },
+        {
+          "kernel": 3,
+          "dilation": 1,
+          "se": true,
+          "expansion": 6,
+          "depth": 2
+        },
+        {
+          "kernel": 7,
+          "dilation": 1,
+          "se": true,
+          "expansion": 3,
+          "depth": 3
+        },
+        {
+          "kernel": 3,
+          "dilation": 2,
+          "se": true,
+          "expansion": 2,
+          "depth": 1
+        },
+        {
+          "kernel": 5,
+          "dilation": 2,
+          "se": true,
+          "expansion": 2,
+          "depth": 2
+        }
+      ]
+    },
+    "combined_rank_score": 0.6384180790960452
+  },
+  {
+    "synflow": 92.1202503037639,
+    "snip": 133.31526676332578,
+    "naswot": 414.7103576660156,
+    "flops": 153639104,
+    "params": 570174,
+    "cfg": {
+      "width_mult": 0.75,
+      "stages": [
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": true,
+          "expansion": 4,
+          "depth": 3
+        },
+        {
+          "kernel": 7,
+          "dilation": 1,
+          "se": true,
+          "expansion": 2,
+          "depth": 3
+        },
+        {
+          "kernel": 7,
+          "dilation": 1,
+          "se": true,
+          "expansion": 4,
+          "depth": 3
+        },
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": false,
+          "expansion": 2,
+          "depth": 2
+        },
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": true,
+          "expansion": 3,
+          "depth": 3
+        }
+      ]
+    },
+    "combined_rank_score": 0.6271186440677966
+  },
+  {
+    "synflow": 91.93547391348648,
+    "snip": 130.04240025649779,
+    "naswot": 414.89715576171875,
+    "flops": 127620992,
+    "params": 735836,
+    "cfg": {
+      "width_mult": 0.75,
+      "stages": [
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": false,
+          "expansion": 2,
+          "depth": 3
+        },
+        {
+          "kernel": 5,
+          "dilation": 2,
+          "se": true,
+          "expansion": 6,
+          "depth": 3
+        },
+        {
+          "kernel": 7,
+          "dilation": 1,
+          "se": true,
+          "expansion": 3,
+          "depth": 2
+        },
+        {
+          "kernel": 3,
+          "dilation": 2,
+          "se": false,
+          "expansion": 3,
+          "depth": 2
+        },
+        {
+          "kernel": 5,
+          "dilation": 1,
+          "se": true,
+          "expansion": 4,
+          "depth": 3
+        }
+      ]
+    },
+    "combined_rank_score": 0.6045197740112995
+  },
+  {
+    "synflow": 119.40875670694732,
+    "snip": 66.44492190366145,
+    "naswot": 409.6061706542969,
+    "flops": 131090112,
+    "params": 755610,
+    "cfg": {
+      "width_mult": 1.25,
+      "stages": [
+        {
+          "kernel": 5,
+          "dilation": 1,
+          "se": true,
+          "expansion": 6,
+          "depth": 1
+        },
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": true,
+          "expansion": 4,
+          "depth": 1
+        },
+        {
+          "kernel": 3,
+          "dilation": 2,
+          "se": false,
+          "expansion": 2,
+          "depth": 3
+        },
+        {
+          "kernel": 3,
+          "dilation": 2,
+          "se": false,
+          "expansion": 4,
+          "depth": 1
+        },
+        {
+          "kernel": 3,
+          "dilation": 2,
+          "se": true,
+          "expansion": 3,
+          "depth": 2
+        }
+      ]
+    },
+    "combined_rank_score": 0.5649717514124294
+  },
+  {
+    "synflow": 109.56935799251369,
+    "snip": 110.30612895038212,
+    "naswot": 395.97100830078125,
+    "flops": 86089952,
+    "params": 1228762,
+    "cfg": {
+      "width_mult": 1.0,
+      "stages": [
+        {
+          "kernel": 3,
+          "dilation": 1,
+          "se": true,
+          "expansion": 6,
+          "depth": 1
+        },
+        {
+          "kernel": 3,
+          "dilation": 2,
+          "se": true,
+          "expansion": 2,
+          "depth": 3
+        },
+        {
+          "kernel": 7,
+          "dilation": 1,
+          "se": false,
+          "expansion": 3,
+          "depth": 3
+        },
+        {
+          "kernel": 5,
+          "dilation": 1,
+          "se": false,
+          "expansion": 2,
+          "depth": 3
+        },
+        {
+          "kernel": 5,
+          "dilation": 1,
+          "se": true,
+          "expansion": 6,
+          "depth": 2
+        }
+      ]
+    },
+    "combined_rank_score": 0.559322033898305
+  },
+  {
+    "synflow": 107.7311421231716,
+    "snip": 83.94784435472684,
+    "naswot": 403.3421630859375,
+    "flops": 93503424,
+    "params": 310982,
+    "cfg": {
+      "width_mult": 1.0,
+      "stages": [
+        {
+          "kernel": 5,
+          "dilation": 2,
+          "se": false,
+          "expansion": 3,
+          "depth": 2
+        },
+        {
+          "kernel": 3,
+          "dilation": 1,
+          "se": true,
+          "expansion": 2,
+          "depth": 2
+        },
+        {
+          "kernel": 5,
+          "dilation": 2,
+          "se": false,
+          "expansion": 6,
+          "depth": 3
+        },
+        {
+          "kernel": 3,
+          "dilation": 2,
+          "se": false,
+          "expansion": 4,
+          "depth": 3
+        },
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": false,
+          "expansion": 2,
+          "depth": 1
+        }
+      ]
+    },
+    "combined_rank_score": 0.5536723163841808
+  },
+  {
+    "synflow": 93.79538253918872,
+    "snip": 118.2032678394171,
+    "naswot": 407.69970703125,
+    "flops": 97033536,
+    "params": 491458,
+    "cfg": {
+      "width_mult": 0.75,
+      "stages": [
+        {
+          "kernel": 7,
+          "dilation": 1,
+          "se": true,
+          "expansion": 2,
+          "depth": 2
+        },
+        {
+          "kernel": 5,
+          "dilation": 1,
+          "se": true,
+          "expansion": 4,
+          "depth": 3
+        },
+        {
+          "kernel": 5,
+          "dilation": 1,
+          "se": false,
+          "expansion": 4,
+          "depth": 2
+        },
+        {
+          "kernel": 3,
+          "dilation": 2,
+          "se": true,
+          "expansion": 6,
+          "depth": 2
+        },
+        {
+          "kernel": 5,
+          "dilation": 2,
+          "se": false,
+          "expansion": 3,
+          "depth": 3
+        }
+      ]
+    },
+    "combined_rank_score": 0.5480225988700564
+  },
+  {
+    "synflow": 116.44789891102664,
+    "snip": 78.83097165657091,
+    "naswot": 397.26904296875,
+    "flops": 111137696,
+    "params": 1222116,
+    "cfg": {
+      "width_mult": 1.25,
+      "stages": [
+        {
+          "kernel": 3,
+          "dilation": 2,
+          "se": false,
+          "expansion": 3,
+          "depth": 1
+        },
+        {
+          "kernel": 5,
+          "dilation": 2,
+          "se": true,
+          "expansion": 4,
+          "depth": 1
+        },
+        {
+          "kernel": 5,
+          "dilation": 2,
+          "se": false,
+          "expansion": 4,
+          "depth": 3
+        },
+        {
+          "kernel": 7,
+          "dilation": 1,
+          "se": false,
+          "expansion": 3,
+          "depth": 1
+        },
+        {
+          "kernel": 5,
+          "dilation": 2,
+          "se": true,
+          "expansion": 3,
+          "depth": 3
+        }
+      ]
+    },
+    "combined_rank_score": 0.5310734463276836
+  },
+  {
+    "synflow": 110.07863049891603,
+    "snip": 67.32377984810955,
+    "naswot": 409.4168395996094,
+    "flops": 116320704,
+    "params": 364958,
+    "cfg": {
+      "width_mult": 1.0,
+      "stages": [
+        {
+          "kernel": 5,
+          "dilation": 1,
+          "se": false,
+          "expansion": 4,
+          "depth": 1
+        },
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": false,
+          "expansion": 6,
+          "depth": 3
+        },
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": false,
+          "expansion": 2,
+          "depth": 1
+        },
+        {
+          "kernel": 7,
+          "dilation": 1,
+          "se": false,
+          "expansion": 4,
+          "depth": 3
+        },
+        {
+          "kernel": 7,
+          "dilation": 1,
+          "se": true,
+          "expansion": 3,
+          "depth": 1
+        }
+      ]
+    },
+    "combined_rank_score": 0.5310734463276836
+  },
+  {
+    "synflow": 121.50128809289163,
+    "snip": 49.13907187641598,
+    "naswot": 407.40673828125,
+    "flops": 149093216,
+    "params": 382238,
+    "cfg": {
+      "width_mult": 1.25,
+      "stages": [
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": false,
+          "expansion": 2,
+          "depth": 3
+        },
+        {
+          "kernel": 5,
+          "dilation": 1,
+          "se": false,
+          "expansion": 4,
+          "depth": 1
+        },
+        {
+          "kernel": 7,
+          "dilation": 1,
+          "se": true,
+          "expansion": 6,
+          "depth": 1
+        },
+        {
+          "kernel": 3,
+          "dilation": 2,
+          "se": true,
+          "expansion": 3,
+          "depth": 1
+        },
+        {
+          "kernel": 3,
+          "dilation": 1,
+          "se": false,
+          "expansion": 6,
+          "depth": 1
+        }
+      ]
+    },
+    "combined_rank_score": 0.5254237288135594
+  },
+  {
+    "synflow": 106.8750571776618,
+    "snip": 79.03438060708868,
+    "naswot": 404.5144348144531,
+    "flops": 98765088,
+    "params": 703174,
+    "cfg": {
+      "width_mult": 1.0,
+      "stages": [
+        {
+          "kernel": 3,
+          "dilation": 1,
+          "se": true,
+          "expansion": 6,
+          "depth": 2
+        },
+        {
+          "kernel": 7,
+          "dilation": 1,
+          "se": false,
+          "expansion": 3,
+          "depth": 1
+        },
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": false,
+          "expansion": 2,
+          "depth": 2
+        },
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": true,
+          "expansion": 2,
+          "depth": 3
+        },
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": false,
+          "expansion": 6,
+          "depth": 2
+        }
+      ]
+    },
+    "combined_rank_score": 0.5254237288135593
+  },
+  {
+    "synflow": 106.54057290780474,
+    "snip": 81.31276343679929,
+    "naswot": 402.96429443359375,
+    "flops": 95924384,
+    "params": 760138,
+    "cfg": {
+      "width_mult": 1.0,
+      "stages": [
+        {
+          "kernel": 3,
+          "dilation": 2,
+          "se": false,
+          "expansion": 4,
+          "depth": 2
+        },
+        {
+          "kernel": 5,
+          "dilation": 2,
+          "se": true,
+          "expansion": 2,
+          "depth": 3
+        },
+        {
+          "kernel": 3,
+          "dilation": 1,
+          "se": false,
+          "expansion": 6,
+          "depth": 2
+        },
+        {
+          "kernel": 7,
+          "dilation": 1,
+          "se": true,
+          "expansion": 6,
+          "depth": 2
+        },
+        {
+          "kernel": 3,
+          "dilation": 1,
+          "se": true,
+          "expansion": 3,
+          "depth": 2
+        }
+      ]
+    },
+    "combined_rank_score": 0.519774011299435
+  },
+  {
+    "synflow": 110.18212573917117,
+    "snip": 75.43808901094599,
+    "naswot": 395.2674255371094,
+    "flops": 76153888,
+    "params": 697542,
+    "cfg": {
+      "width_mult": 1.0,
+      "stages": [
+        {
+          "kernel": 3,
+          "dilation": 1,
+          "se": false,
+          "expansion": 3,
+          "depth": 2
+        },
+        {
+          "kernel": 5,
+          "dilation": 1,
+          "se": false,
+          "expansion": 2,
+          "depth": 1
+        },
+        {
+          "kernel": 5,
+          "dilation": 1,
+          "se": false,
+          "expansion": 3,
+          "depth": 3
+        },
+        {
+          "kernel": 3,
+          "dilation": 1,
+          "se": true,
+          "expansion": 6,
+          "depth": 3
+        },
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": true,
+          "expansion": 4,
+          "depth": 1
+        }
+      ]
+    },
+    "combined_rank_score": 0.46892655367231634
+  },
+  {
+    "synflow": 91.9306706294592,
+    "snip": 150.13177723201807,
+    "naswot": 396.8553466796875,
+    "flops": 102264832,
+    "params": 640478,
+    "cfg": {
+      "width_mult": 0.75,
+      "stages": [
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": false,
+          "expansion": 2,
+          "depth": 3
+        },
+        {
+          "kernel": 3,
+          "dilation": 1,
+          "se": false,
+          "expansion": 2,
+          "depth": 3
+        },
+        {
+          "kernel": 3,
+          "dilation": 2,
+          "se": false,
+          "expansion": 3,
+          "depth": 3
+        },
+        {
+          "kernel": 7,
+          "dilation": 1,
+          "se": false,
+          "expansion": 6,
+          "depth": 3
+        },
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": true,
+          "expansion": 3,
+          "depth": 3
+        }
+      ]
+    },
+    "combined_rank_score": 0.46327683615819215
+  },
+  {
+    "synflow": 93.2377439669799,
+    "snip": 71.97272133792285,
+    "naswot": 412.640869140625,
+    "flops": 144270784,
+    "params": 728398,
+    "cfg": {
+      "width_mult": 0.75,
+      "stages": [
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": true,
+          "expansion": 6,
+          "depth": 2
+        },
+        {
+          "kernel": 5,
+          "dilation": 2,
+          "se": false,
+          "expansion": 3,
+          "depth": 2
+        },
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": false,
+          "expansion": 4,
+          "depth": 2
+        },
+        {
+          "kernel": 7,
+          "dilation": 1,
+          "se": true,
+          "expansion": 4,
+          "depth": 1
+        },
+        {
+          "kernel": 5,
+          "dilation": 2,
+          "se": true,
+          "expansion": 6,
+          "depth": 2
+        }
+      ]
+    },
+    "combined_rank_score": 0.46327683615819215
+  },
+  {
+    "synflow": 94.48008120968007,
+    "snip": 69.56036457901064,
+    "naswot": 410.4072265625,
+    "flops": 104596672,
+    "params": 345574,
+    "cfg": {
+      "width_mult": 0.75,
+      "stages": [
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": false,
+          "expansion": 3,
+          "depth": 1
+        },
+        {
+          "kernel": 5,
+          "dilation": 1,
+          "se": false,
+          "expansion": 6,
+          "depth": 3
+        },
+        {
+          "kernel": 5,
+          "dilation": 2,
+          "se": true,
+          "expansion": 6,
+          "depth": 2
+        },
+        {
+          "kernel": 3,
+          "dilation": 2,
+          "se": false,
+          "expansion": 6,
+          "depth": 1
+        },
+        {
+          "kernel": 7,
+          "dilation": 1,
+          "se": false,
+          "expansion": 4,
+          "depth": 2
+        }
+      ]
+    },
+    "combined_rank_score": 0.46327683615819204
+  },
+  {
+    "synflow": 115.8371016213423,
+    "snip": 56.115241801177035,
+    "naswot": 401.71875,
+    "flops": 120513792,
+    "params": 384264,
+    "cfg": {
+      "width_mult": 1.25,
+      "stages": [
+        {
+          "kernel": 7,
+          "dilation": 1,
+          "se": true,
+          "expansion": 4,
+          "depth": 1
+        },
+        {
+          "kernel": 5,
+          "dilation": 2,
+          "se": false,
+          "expansion": 3,
+          "depth": 2
+        },
+        {
+          "kernel": 5,
+          "dilation": 1,
+          "se": false,
+          "expansion": 3,
+          "depth": 1
+        },
+        {
+          "kernel": 3,
+          "dilation": 2,
+          "se": false,
+          "expansion": 2,
+          "depth": 3
+        },
+        {
+          "kernel": 5,
+          "dilation": 1,
+          "se": true,
+          "expansion": 3,
+          "depth": 1
+        }
+      ]
+    },
+    "combined_rank_score": 0.45197740112994356
+  },
+  {
+    "synflow": 90.0120682791021,
+    "snip": 70.65464433272427,
+    "naswot": 417.07086181640625,
+    "flops": 123362496,
+    "params": 273656,
+    "cfg": {
+      "width_mult": 0.75,
+      "stages": [
+        {
+          "kernel": 5,
+          "dilation": 2,
+          "se": false,
+          "expansion": 6,
+          "depth": 2
+        },
+        {
+          "kernel": 3,
+          "dilation": 2,
+          "se": true,
+          "expansion": 6,
+          "depth": 2
+        },
+        {
+          "kernel": 7,
+          "dilation": 1,
+          "se": true,
+          "expansion": 3,
+          "depth": 2
+        },
+        {
+          "kernel": 5,
+          "dilation": 2,
+          "se": false,
+          "expansion": 6,
+          "depth": 2
+        },
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": false,
+          "expansion": 6,
+          "depth": 1
+        }
+      ]
+    },
+    "combined_rank_score": 0.4350282485875706
+  },
+  {
+    "synflow": 117.52548392672907,
+    "snip": 56.712539539759746,
+    "naswot": 396.78118896484375,
+    "flops": 119727968,
+    "params": 770442,
+    "cfg": {
+      "width_mult": 1.25,
+      "stages": [
+        {
+          "kernel": 7,
+          "dilation": 1,
+          "se": true,
+          "expansion": 2,
+          "depth": 1
+        },
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": false,
+          "expansion": 6,
+          "depth": 1
+        },
+        {
+          "kernel": 3,
+          "dilation": 2,
+          "se": true,
+          "expansion": 4,
+          "depth": 1
+        },
+        {
+          "kernel": 5,
+          "dilation": 2,
+          "se": true,
+          "expansion": 6,
+          "depth": 2
+        },
+        {
+          "kernel": 5,
+          "dilation": 2,
+          "se": false,
+          "expansion": 6,
+          "depth": 1
+        }
+      ]
+    },
+    "combined_rank_score": 0.42937853107344637
+  },
+  {
+    "synflow": 102.01400730554451,
+    "snip": 74.60860202054573,
+    "naswot": 401.5104064941406,
+    "flops": 95421504,
+    "params": 443266,
+    "cfg": {
+      "width_mult": 1.0,
+      "stages": [
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": true,
+          "expansion": 2,
+          "depth": 3
+        },
+        {
+          "kernel": 3,
+          "dilation": 2,
+          "se": false,
+          "expansion": 6,
+          "depth": 1
+        },
+        {
+          "kernel": 7,
+          "dilation": 1,
+          "se": false,
+          "expansion": 4,
+          "depth": 1
+        },
+        {
+          "kernel": 3,
+          "dilation": 1,
+          "se": false,
+          "expansion": 4,
+          "depth": 3
+        },
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": true,
+          "expansion": 2,
+          "depth": 2
+        }
+      ]
+    },
+    "combined_rank_score": 0.4180790960451978
+  },
+  {
+    "synflow": 92.33692111130586,
+    "snip": 84.81251586269354,
+    "naswot": 400.55419921875,
+    "flops": 86851008,
+    "params": 558650,
+    "cfg": {
+      "width_mult": 0.75,
+      "stages": [
+        {
+          "kernel": 3,
+          "dilation": 2,
+          "se": false,
+          "expansion": 3,
+          "depth": 1
+        },
+        {
+          "kernel": 3,
+          "dilation": 2,
+          "se": false,
+          "expansion": 6,
+          "depth": 3
+        },
+        {
+          "kernel": 3,
+          "dilation": 1,
+          "se": true,
+          "expansion": 4,
+          "depth": 2
+        },
+        {
+          "kernel": 5,
+          "dilation": 1,
+          "se": true,
+          "expansion": 4,
+          "depth": 3
+        },
+        {
+          "kernel": 7,
+          "dilation": 1,
+          "se": false,
+          "expansion": 6,
+          "depth": 2
+        }
+      ]
+    },
+    "combined_rank_score": 0.4011299435028249
+  },
+  {
+    "synflow": 106.45194964716211,
+    "snip": 52.196286245191004,
+    "naswot": 406.1207580566406,
+    "flops": 104049184,
+    "params": 367730,
+    "cfg": {
+      "width_mult": 1.0,
+      "stages": [
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": false,
+          "expansion": 4,
+          "depth": 2
+        },
+        {
+          "kernel": 3,
+          "dilation": 2,
+          "se": false,
+          "expansion": 4,
+          "depth": 2
+        },
+        {
+          "kernel": 5,
+          "dilation": 1,
+          "se": false,
+          "expansion": 3,
+          "depth": 1
+        },
+        {
+          "kernel": 5,
+          "dilation": 1,
+          "se": false,
+          "expansion": 2,
+          "depth": 2
+        },
+        {
+          "kernel": 5,
+          "dilation": 2,
+          "se": true,
+          "expansion": 6,
+          "depth": 1
+        }
+      ]
+    },
+    "combined_rank_score": 0.384180790960452
+  },
+  {
+    "synflow": 112.6811101806361,
+    "snip": 54.069635609124816,
+    "naswot": 396.07708740234375,
+    "flops": 69031488,
+    "params": 522018,
+    "cfg": {
+      "width_mult": 1.0,
+      "stages": [
+        {
+          "kernel": 5,
+          "dilation": 2,
+          "se": false,
+          "expansion": 6,
+          "depth": 1
+        },
+        {
+          "kernel": 3,
+          "dilation": 1,
+          "se": true,
+          "expansion": 4,
+          "depth": 1
+        },
+        {
+          "kernel": 5,
+          "dilation": 1,
+          "se": true,
+          "expansion": 2,
+          "depth": 2
+        },
+        {
+          "kernel": 5,
+          "dilation": 2,
+          "se": true,
+          "expansion": 4,
+          "depth": 1
+        },
+        {
+          "kernel": 7,
+          "dilation": 1,
+          "se": true,
+          "expansion": 2,
+          "depth": 3
+        }
+      ]
+    },
+    "combined_rank_score": 0.384180790960452
+  },
+  {
+    "synflow": 104.29649186089591,
+    "snip": 76.32349175370473,
+    "naswot": 394.332763671875,
+    "flops": 82150816,
+    "params": 607754,
+    "cfg": {
+      "width_mult": 1.0,
+      "stages": [
+        {
+          "kernel": 3,
+          "dilation": 2,
+          "se": true,
+          "expansion": 4,
+          "depth": 2
+        },
+        {
+          "kernel": 7,
+          "dilation": 1,
+          "se": true,
+          "expansion": 2,
+          "depth": 2
+        },
+        {
+          "kernel": 5,
+          "dilation": 2,
+          "se": false,
+          "expansion": 2,
+          "depth": 2
+        },
+        {
+          "kernel": 5,
+          "dilation": 1,
+          "se": false,
+          "expansion": 6,
+          "depth": 2
+        },
+        {
+          "kernel": 7,
+          "dilation": 1,
+          "se": true,
+          "expansion": 3,
+          "depth": 2
+        }
+      ]
+    },
+    "combined_rank_score": 0.3728813559322034
+  },
+  {
+    "synflow": 91.10367707117621,
+    "snip": 67.06260393578123,
+    "naswot": 411.0052795410156,
+    "flops": 105350080,
+    "params": 451534,
+    "cfg": {
+      "width_mult": 0.75,
+      "stages": [
+        {
+          "kernel": 5,
+          "dilation": 2,
+          "se": true,
+          "expansion": 6,
+          "depth": 2
+        },
+        {
+          "kernel": 3,
+          "dilation": 2,
+          "se": false,
+          "expansion": 4,
+          "depth": 1
+        },
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": true,
+          "expansion": 2,
+          "depth": 2
+        },
+        {
+          "kernel": 3,
+          "dilation": 1,
+          "se": true,
+          "expansion": 6,
+          "depth": 3
+        },
+        {
+          "kernel": 3,
+          "dilation": 2,
+          "se": true,
+          "expansion": 4,
+          "depth": 1
+        }
+      ]
+    },
+    "combined_rank_score": 0.3502824858757062
+  },
+  {
+    "synflow": 105.14591768973332,
+    "snip": 49.58023243212665,
+    "naswot": 400.7170104980469,
+    "flops": 79577792,
+    "params": 381670,
+    "cfg": {
+      "width_mult": 1.0,
+      "stages": [
+        {
+          "kernel": 3,
+          "dilation": 1,
+          "se": false,
+          "expansion": 4,
+          "depth": 2
+        },
+        {
+          "kernel": 5,
+          "dilation": 1,
+          "se": false,
+          "expansion": 4,
+          "depth": 1
+        },
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": true,
+          "expansion": 6,
+          "depth": 1
+        },
+        {
+          "kernel": 5,
+          "dilation": 1,
+          "se": false,
+          "expansion": 4,
+          "depth": 3
+        },
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": true,
+          "expansion": 4,
+          "depth": 1
+        }
+      ]
+    },
+    "combined_rank_score": 0.3163841807909605
+  },
+  {
+    "synflow": 102.21271348332812,
+    "snip": 72.9897876806208,
+    "naswot": 389.058349609375,
+    "flops": 82865312,
+    "params": 766842,
+    "cfg": {
+      "width_mult": 1.0,
+      "stages": [
+        {
+          "kernel": 5,
+          "dilation": 1,
+          "se": true,
+          "expansion": 2,
+          "depth": 1
+        },
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": false,
+          "expansion": 6,
+          "depth": 1
+        },
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": false,
+          "expansion": 3,
+          "depth": 2
+        },
+        {
+          "kernel": 7,
+          "dilation": 1,
+          "se": false,
+          "expansion": 6,
+          "depth": 2
+        },
+        {
+          "kernel": 5,
+          "dilation": 2,
+          "se": false,
+          "expansion": 4,
+          "depth": 3
+        }
+      ]
+    },
+    "combined_rank_score": 0.3163841807909605
+  },
+  {
+    "synflow": 109.34835158447095,
+    "snip": 47.84998031944269,
+    "naswot": 394.4267272949219,
+    "flops": 87376928,
+    "params": 187794,
+    "cfg": {
+      "width_mult": 1.0,
+      "stages": [
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": true,
+          "expansion": 2,
+          "depth": 3
+        },
+        {
+          "kernel": 7,
+          "dilation": 1,
+          "se": false,
+          "expansion": 3,
+          "depth": 2
+        },
+        {
+          "kernel": 7,
+          "dilation": 1,
+          "se": false,
+          "expansion": 3,
+          "depth": 1
+        },
+        {
+          "kernel": 7,
+          "dilation": 1,
+          "se": false,
+          "expansion": 2,
+          "depth": 2
+        },
+        {
+          "kernel": 5,
+          "dilation": 2,
+          "se": true,
+          "expansion": 2,
+          "depth": 1
+        }
+      ]
+    },
+    "combined_rank_score": 0.3107344632768362
+  },
+  {
+    "synflow": 87.70899217401166,
+    "snip": 67.28981422209472,
+    "naswot": 406.2838134765625,
+    "flops": 89846208,
+    "params": 361956,
+    "cfg": {
+      "width_mult": 0.75,
+      "stages": [
+        {
+          "kernel": 5,
+          "dilation": 2,
+          "se": true,
+          "expansion": 3,
+          "depth": 2
+        },
+        {
+          "kernel": 3,
+          "dilation": 2,
+          "se": true,
+          "expansion": 6,
+          "depth": 2
+        },
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": true,
+          "expansion": 3,
+          "depth": 1
+        },
+        {
+          "kernel": 5,
+          "dilation": 2,
+          "se": false,
+          "expansion": 6,
+          "depth": 3
+        },
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": true,
+          "expansion": 2,
+          "depth": 2
+        }
+      ]
+    },
+    "combined_rank_score": 0.288135593220339
+  },
+  {
+    "synflow": 94.37561666994588,
+    "snip": 55.016107325674966,
+    "naswot": 399.93212890625,
+    "flops": 70061376,
+    "params": 216730,
+    "cfg": {
+      "width_mult": 0.75,
+      "stages": [
+        {
+          "kernel": 5,
+          "dilation": 1,
+          "se": false,
+          "expansion": 3,
+          "depth": 2
+        },
+        {
+          "kernel": 3,
+          "dilation": 1,
+          "se": true,
+          "expansion": 4,
+          "depth": 2
+        },
+        {
+          "kernel": 3,
+          "dilation": 1,
+          "se": true,
+          "expansion": 6,
+          "depth": 1
+        },
+        {
+          "kernel": 3,
+          "dilation": 2,
+          "se": false,
+          "expansion": 4,
+          "depth": 1
+        },
+        {
+          "kernel": 5,
+          "dilation": 1,
+          "se": true,
+          "expansion": 2,
+          "depth": 2
+        }
+      ]
+    },
+    "combined_rank_score": 0.288135593220339
+  },
+  {
+    "synflow": 107.00849311286584,
+    "snip": 48.21476895757951,
+    "naswot": 393.5296630859375,
+    "flops": 76302176,
+    "params": 1130454,
+    "cfg": {
+      "width_mult": 1.0,
+      "stages": [
+        {
+          "kernel": 5,
+          "dilation": 2,
+          "se": false,
+          "expansion": 3,
+          "depth": 2
+        },
+        {
+          "kernel": 3,
+          "dilation": 2,
+          "se": false,
+          "expansion": 4,
+          "depth": 1
+        },
+        {
+          "kernel": 7,
+          "dilation": 1,
+          "se": true,
+          "expansion": 2,
+          "depth": 1
+        },
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": false,
+          "expansion": 6,
+          "depth": 1
+        },
+        {
+          "kernel": 3,
+          "dilation": 2,
+          "se": true,
+          "expansion": 6,
+          "depth": 2
+        }
+      ]
+    },
+    "combined_rank_score": 0.2768361581920904
+  },
+  {
+    "synflow": 89.75759525970352,
+    "snip": 58.62650886597112,
+    "naswot": 405.5099182128906,
+    "flops": 74229760,
+    "params": 133594,
+    "cfg": {
+      "width_mult": 0.75,
+      "stages": [
+        {
+          "kernel": 3,
+          "dilation": 1,
+          "se": false,
+          "expansion": 3,
+          "depth": 3
+        },
+        {
+          "kernel": 3,
+          "dilation": 1,
+          "se": true,
+          "expansion": 3,
+          "depth": 3
+        },
+        {
+          "kernel": 3,
+          "dilation": 2,
+          "se": false,
+          "expansion": 3,
+          "depth": 3
+        },
+        {
+          "kernel": 5,
+          "dilation": 1,
+          "se": false,
+          "expansion": 2,
+          "depth": 1
+        },
+        {
+          "kernel": 3,
+          "dilation": 2,
+          "se": false,
+          "expansion": 4,
+          "depth": 1
+        }
+      ]
+    },
+    "combined_rank_score": 0.2655367231638418
+  },
+  {
+    "synflow": 92.80769558305474,
+    "snip": 68.86926686672086,
+    "naswot": 390.5842590332031,
+    "flops": 63376128,
+    "params": 581174,
+    "cfg": {
+      "width_mult": 0.75,
+      "stages": [
+        {
+          "kernel": 3,
+          "dilation": 1,
+          "se": false,
+          "expansion": 6,
+          "depth": 1
+        },
+        {
+          "kernel": 3,
+          "dilation": 2,
+          "se": false,
+          "expansion": 3,
+          "depth": 1
+        },
+        {
+          "kernel": 5,
+          "dilation": 1,
+          "se": true,
+          "expansion": 4,
+          "depth": 2
+        },
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": true,
+          "expansion": 3,
+          "depth": 3
+        },
+        {
+          "kernel": 5,
+          "dilation": 2,
+          "se": true,
+          "expansion": 3,
+          "depth": 3
+        }
+      ]
+    },
+    "combined_rank_score": 0.24858757062146894
+  },
+  {
+    "synflow": 97.4637224850594,
+    "snip": 67.86978802180965,
+    "naswot": 383.0787048339844,
+    "flops": 56285248,
+    "params": 466482,
+    "cfg": {
+      "width_mult": 0.75,
+      "stages": [
+        {
+          "kernel": 5,
+          "dilation": 1,
+          "se": true,
+          "expansion": 3,
+          "depth": 1
+        },
+        {
+          "kernel": 5,
+          "dilation": 2,
+          "se": true,
+          "expansion": 3,
+          "depth": 1
+        },
+        {
+          "kernel": 3,
+          "dilation": 1,
+          "se": true,
+          "expansion": 4,
+          "depth": 2
+        },
+        {
+          "kernel": 3,
+          "dilation": 2,
+          "se": true,
+          "expansion": 6,
+          "depth": 3
+        },
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": false,
+          "expansion": 2,
+          "depth": 2
+        }
+      ]
+    },
+    "combined_rank_score": 0.24293785310734464
+  },
+  {
+    "synflow": 105.06578406847257,
+    "snip": 52.68957109263283,
+    "naswot": 389.03759765625,
+    "flops": 75876544,
+    "params": 371138,
+    "cfg": {
+      "width_mult": 1.0,
+      "stages": [
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": false,
+          "expansion": 2,
+          "depth": 1
+        },
+        {
+          "kernel": 3,
+          "dilation": 1,
+          "se": false,
+          "expansion": 4,
+          "depth": 2
+        },
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": true,
+          "expansion": 6,
+          "depth": 2
+        },
+        {
+          "kernel": 5,
+          "dilation": 1,
+          "se": false,
+          "expansion": 4,
+          "depth": 2
+        },
+        {
+          "kernel": 3,
+          "dilation": 2,
+          "se": true,
+          "expansion": 4,
+          "depth": 1
+        }
+      ]
+    },
+    "combined_rank_score": 0.22598870056497175
+  },
+  {
+    "synflow": 92.79404075810089,
+    "snip": 68.6032530139164,
+    "naswot": 386.372314453125,
+    "flops": 67160384,
+    "params": 462770,
+    "cfg": {
+      "width_mult": 0.75,
+      "stages": [
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": true,
+          "expansion": 2,
+          "depth": 1
+        },
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": true,
+          "expansion": 6,
+          "depth": 1
+        },
+        {
+          "kernel": 3,
+          "dilation": 2,
+          "se": false,
+          "expansion": 4,
+          "depth": 2
+        },
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": false,
+          "expansion": 2,
+          "depth": 3
+        },
+        {
+          "kernel": 7,
+          "dilation": 1,
+          "se": false,
+          "expansion": 4,
+          "depth": 3
+        }
+      ]
+    },
+    "combined_rank_score": 0.22033898305084748
+  },
+  {
+    "synflow": 105.85085944676393,
+    "snip": 35.911075808106034,
+    "naswot": 384.647705078125,
+    "flops": 62662240,
+    "params": 163810,
+    "cfg": {
+      "width_mult": 1.0,
+      "stages": [
+        {
+          "kernel": 7,
+          "dilation": 1,
+          "se": false,
+          "expansion": 2,
+          "depth": 2
+        },
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": false,
+          "expansion": 3,
+          "depth": 1
+        },
+        {
+          "kernel": 3,
+          "dilation": 2,
+          "se": false,
+          "expansion": 6,
+          "depth": 1
+        },
+        {
+          "kernel": 5,
+          "dilation": 2,
+          "se": false,
+          "expansion": 2,
+          "depth": 2
+        },
+        {
+          "kernel": 7,
+          "dilation": 1,
+          "se": false,
+          "expansion": 2,
+          "depth": 1
+        }
+      ]
+    },
+    "combined_rank_score": 0.16949152542372883
+  },
+  {
+    "synflow": 92.09893423819449,
+    "snip": 40.21806362553252,
+    "naswot": 391.7434997558594,
+    "flops": 63846656,
+    "params": 179234,
+    "cfg": {
+      "width_mult": 0.75,
+      "stages": [
+        {
+          "kernel": 3,
+          "dilation": 2,
+          "se": true,
+          "expansion": 6,
+          "depth": 1
+        },
+        {
+          "kernel": 5,
+          "dilation": 1,
+          "se": false,
+          "expansion": 6,
+          "depth": 1
+        },
+        {
+          "kernel": 5,
+          "dilation": 2,
+          "se": true,
+          "expansion": 4,
+          "depth": 2
+        },
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": false,
+          "expansion": 3,
+          "depth": 2
+        },
+        {
+          "kernel": 3,
+          "dilation": 1,
+          "se": false,
+          "expansion": 4,
+          "depth": 1
+        }
+      ]
+    },
+    "combined_rank_score": 0.11299435028248589
+  },
+  {
+    "synflow": 90.68568471859908,
+    "snip": 47.03672273329357,
+    "naswot": 394.2372741699219,
+    "flops": 67265088,
+    "params": 176954,
+    "cfg": {
+      "width_mult": 0.75,
+      "stages": [
+        {
+          "kernel": 5,
+          "dilation": 2,
+          "se": true,
+          "expansion": 2,
+          "depth": 3
+        },
+        {
+          "kernel": 5,
+          "dilation": 1,
+          "se": true,
+          "expansion": 6,
+          "depth": 1
+        },
+        {
+          "kernel": 5,
+          "dilation": 1,
+          "se": true,
+          "expansion": 4,
+          "depth": 1
+        },
+        {
+          "kernel": 5,
+          "dilation": 2,
+          "se": false,
+          "expansion": 2,
+          "depth": 2
+        },
+        {
+          "kernel": 3,
+          "dilation": 1,
+          "se": false,
+          "expansion": 2,
+          "depth": 2
+        }
+      ]
+    },
+    "combined_rank_score": 0.11299435028248589
+  },
+  {
+    "synflow": 94.00700381761999,
+    "snip": 37.24471936043119,
+    "naswot": 377.16168212890625,
+    "flops": 43634240,
+    "params": 170690,
+    "cfg": {
+      "width_mult": 0.75,
+      "stages": [
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": false,
+          "expansion": 2,
+          "depth": 1
+        },
+        {
+          "kernel": 3,
+          "dilation": 1,
+          "se": true,
+          "expansion": 2,
+          "depth": 2
+        },
+        {
+          "kernel": 5,
+          "dilation": 2,
+          "se": true,
+          "expansion": 2,
+          "depth": 3
+        },
+        {
+          "kernel": 7,
+          "dilation": 1,
+          "se": true,
+          "expansion": 4,
+          "depth": 1
+        },
+        {
+          "kernel": 5,
+          "dilation": 2,
+          "se": false,
+          "expansion": 6,
+          "depth": 1
+        }
+      ]
+    },
+    "combined_rank_score": 0.1016949152542373
+  },
+  {
+    "synflow": 86.94000297029561,
+    "snip": 45.86992153454048,
+    "naswot": 390.6225280761719,
+    "flops": 75013056,
+    "params": 709510,
+    "cfg": {
+      "width_mult": 0.75,
+      "stages": [
+        {
+          "kernel": 7,
+          "dilation": 1,
+          "se": false,
+          "expansion": 2,
+          "depth": 1
+        },
+        {
+          "kernel": 5,
+          "dilation": 1,
+          "se": false,
+          "expansion": 4,
+          "depth": 3
+        },
+        {
+          "kernel": 5,
+          "dilation": 1,
+          "se": false,
+          "expansion": 6,
+          "depth": 1
+        },
+        {
+          "kernel": 5,
+          "dilation": 2,
+          "se": false,
+          "expansion": 2,
+          "depth": 1
+        },
+        {
+          "kernel": 7,
+          "dilation": 2,
+          "se": true,
+          "expansion": 6,
+          "depth": 2
+        }
+      ]
+    },
+    "combined_rank_score": 0.06779661016949153
+  },
+  {
+    "synflow": 91.94119413047156,
+    "snip": 41.74209814468122,
+    "naswot": 377.6382751464844,
+    "flops": 39909312,
+    "params": 315392,
+    "cfg": {
+      "width_mult": 0.75,
+      "stages": [
+        {
+          "kernel": 5,
+          "dilation": 1,
+          "se": true,
+          "expansion": 2,
+          "depth": 1
+        },
+        {
+          "kernel": 5,
+          "dilation": 2,
+          "se": true,
+          "expansion": 4,
+          "depth": 1
+        },
+        {
+          "kernel": 3,
+          "dilation": 1,
+          "se": true,
+          "expansion": 2,
+          "depth": 1
+        },
+        {
+          "kernel": 7,
+          "dilation": 1,
+          "se": false,
+          "expansion": 3,
+          "depth": 2
+        },
+        {
+          "kernel": 5,
+          "dilation": 2,
+          "se": true,
+          "expansion": 3,
+          "depth": 2
+        }
+      ]
+    },
+    "combined_rank_score": 0.06779661016949153
+  }
+]

@@ -1,0 +1,5 @@
+The result files in this folder (predictions, search logs, configurations and tables)
+are released under the Creative Commons Attribution 4.0 International licence
+(CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+They were produced from three public datasets (BUSI, BUS-BRA, BUSI-WHU), which are
+not redistributed here; please cite the original datasets as well.

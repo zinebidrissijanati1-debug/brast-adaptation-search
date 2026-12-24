@@ -1,0 +1,4 @@
+held_out,backbone,freeze_frac,n_scales,adapter,head_hidden,dropout,backbone_lr_mult,degenerate_ablation
+BUSBRA,convnext_tiny,0.3,3,dilated,256,0.3,0.3,True
+BUSI_WHU,convnext_tiny,0.3,2,se,0,0.1,1.0,False
+BUSI,efficientnet_b1,0.3,3,identity,256,0.3,1.0,False

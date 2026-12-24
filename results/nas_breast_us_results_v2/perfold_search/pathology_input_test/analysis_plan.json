@@ -1,0 +1,28 @@
+{
+ "written_before_first_training": "2026-12-23T11:35",
+ "plan_hash": "4fb1a6c68717bc251c3863fcfbf56217",
+ "question": "Does a pathology-aware input pipeline improve the external AUROC of plain ConvNeXt-Tiny under leakage-free leave-one-cohort-out testing?",
+ "arms": {
+  "control": "lesion box + 10% margin stretched to a square; augmentation: left-right flip p=0.5 and 90/180/270-degree rotation p=0.3 (as before)",
+  "pa_input": "lesion box + 20% at the sides, 20% at the top and 100% of the lesion height below, zero-padded (not stretched) to a square; augmentation: left-right flip p=0.5 only",
+  "pa_input_acq": "pa_input + scanner-style augmentation, each p=0.5: Gaussian blur (sigma 0.4-1.2 px) or unsharp masking (amount 0.3-1.0); gamma 0.7-1.4 (log-uniform) then gain 0.85-1.15; multiplicative Gaussian noise (sd 0.03-0.10)"
+ },
+ "fixed": {
+  "model": "timm convnext_tiny, ImageNet-pretrained, full fine-tuning",
+  "lr": 0.0001,
+  "epochs": 15,
+  "batch_size": 32,
+  "input_px": 224,
+  "seeds": [
+   42,
+   1337,
+   2024,
+   7,
+   2718
+  ],
+  "split": "leave-one-cohort-out; 15% of training images for temperature scaling (same split as all earlier models)"
+ },
+ "primary_comparison": "pa_input minus control: external AUROC averaged over the three held-out cohorts, single models, two-level bootstrap (seeds x images, 2000 replicates), two-sided, Holm-corrected over the two comparisons with control. If the control arm is incomplete, the saved plain ConvNeXt-Tiny predictions (same protocol) are used.",
+ "secondary_comparisons": "pa_input_acq minus control (in the same Holm family). Exploratory: pa_input_acq minus pa_input, 5-seed ensembles, per-cohort AUROC, ECE, sensitivity, specificity.",
+ "reporting": "All arms are reported whatever the outcome; nothing is tuned on a held-out cohort."
+}

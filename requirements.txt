@@ -1,0 +1,8 @@
+# analysis scripts (CPU)
+numpy>=2.0
+pandas>=2.2
+scipy>=1.13
+scikit-learn>=1.5
+matplotlib>=3.9
+opencv-python-headless>=4.10
+# the notebooks additionally use PyTorch, torchvision and timm (installed in the first cell on Colab)

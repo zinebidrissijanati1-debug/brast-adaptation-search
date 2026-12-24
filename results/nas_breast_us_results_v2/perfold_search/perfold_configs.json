@@ -1,0 +1,89 @@
+{
+  "BUSBRA": {
+    "multi_objective": {
+      "backbone": "convnext_tiny",
+      "freeze_frac": 0.3,
+      "n_scales": 3,
+      "adapter": "dilated",
+      "head_hidden": 256,
+      "dropout": 0.3,
+      "backbone_lr_mult": 0.3
+    },
+    "accuracy_only": {
+      "backbone": "convnext_tiny",
+      "freeze_frac": 0.3,
+      "n_scales": 3,
+      "adapter": "dilated",
+      "head_hidden": 256,
+      "dropout": 0.3,
+      "backbone_lr_mult": 0.3
+    },
+    "stageB_acc": 0.8316260753665334,
+    "stageB_auroc": 0.906591357927475,
+    "lowfidelity_corr": {
+      "spearman_rho": 0.028571428571428574,
+      "p_value": 0.9571545189504373,
+      "n": 6
+    },
+    "n_search_images": 1574,
+    "degenerate_ablation": true
+  },
+  "BUSI_WHU": {
+    "multi_objective": {
+      "backbone": "convnext_tiny",
+      "freeze_frac": 0.3,
+      "n_scales": 2,
+      "adapter": "se",
+      "head_hidden": 0,
+      "dropout": 0.1,
+      "backbone_lr_mult": 1.0
+    },
+    "accuracy_only": {
+      "backbone": "convnext_tiny",
+      "freeze_frac": 0.3,
+      "n_scales": 3,
+      "adapter": "dilated",
+      "head_hidden": 256,
+      "dropout": 0.3,
+      "backbone_lr_mult": 0.3
+    },
+    "stageB_acc": 0.8608164424117574,
+    "stageB_auroc": 0.9249662280402253,
+    "lowfidelity_corr": {
+      "spearman_rho": 0.6,
+      "p_value": 0.20799999999999982,
+      "n": 6
+    },
+    "n_search_images": 2522,
+    "degenerate_ablation": false
+  },
+  "BUSI": {
+    "multi_objective": {
+      "backbone": "efficientnet_b1",
+      "freeze_frac": 0.3,
+      "n_scales": 3,
+      "adapter": "identity",
+      "head_hidden": 256,
+      "dropout": 0.3,
+      "backbone_lr_mult": 1.0
+    },
+    "accuracy_only": {
+      "backbone": "convnext_tiny",
+      "freeze_frac": 0.3,
+      "n_scales": 3,
+      "adapter": "dilated",
+      "head_hidden": 256,
+      "dropout": 0.3,
+      "backbone_lr_mult": 0.3
+    },
+    "stageB_acc": 0.8337073917161394,
+    "stageB_auroc": 0.896266027147037,
+    "lowfidelity_corr": {
+      "spearman_rho": 0.08571428571428573,
+      "p_value": 0.8717434402332361,
+      "n": 6
+    },
+    "n_search_images": 2802,
+    "degenerate_ablation": false
+  }
+}

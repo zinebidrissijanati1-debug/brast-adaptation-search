@@ -1,0 +1,13 @@
+search,held_out,selected (multi-objective),minutes A+B,timed_in_one_session,external AUROC (3 seeds),plain ConvNeXt (same seeds)
+rs_s42,BUSBRA,efficientnet_b1/frz0.0/sc3/identity/h256/do0.5/lrm0.3,12.298537778854369,1.0,0.8077662981999353,0.855879616877751
+rs_s42,BUSI,convnext_tiny/frz0.3/sc2/se/h0/do0.1/lrm1.0,19.908384346961974,1.0,0.9035886818495514,0.9034506556245687
+rs_s42,BUSI_WHU,convnext_tiny/frz0.3/sc2/se/h0/do0.1/lrm1.0,18.27312344312668,1.0,0.7984948747891526,0.7974601012066952
+sh_s1,BUSBRA,convnext_tiny/frz0.6/sc2/dilated/h128/do0.1/lrm0.3,21.813011332352957,1.0,0.789472669885337,0.855879616877751
+sh_s1,BUSI,convnext_tiny/frz0.3/sc1/dilated/h0/do0.1/lrm1.0,18.14556855758031,0.0,0.9040027605244999,0.9034506556245687
+sh_s1,BUSI_WHU,convnext_tiny/frz0.0/sc2/dilated/h256/do0.3/lrm0.3,39.679650616645816,1.0,0.8086609575710394,0.7974601012066952
+sh_s2,BUSBRA,efficientnet_b1/frz0.0/sc3/dilated/h256/do0.5/lrm1.0,20.12260059515635,1.0,0.7872256204775342,0.855879616877751
+sh_s2,BUSI,convnext_tiny/frz0.0/sc3/dilated/h256/do0.1/lrm0.3,34.9137152393659,1.0,0.9059314954051795,0.9034506556245687
+sh_s2,BUSI_WHU,efficientnet_b1/frz0.0/sc3/dilated/h256/do0.5/lrm1.0,29.32228688001633,1.0,0.8229904632152589,0.7974601012066952
+sh_s42,BUSBRA,convnext_tiny/frz0.3/sc3/dilated/h256/do0.3/lrm0.3,,,0.8234980260092127,0.855879616877751
+sh_s42,BUSI_WHU,convnext_tiny/frz0.3/sc2/se/h0/do0.1/lrm1.0,,,0.7984948747891526,0.7974601012066952
+sh_s42,BUSI,efficientnet_b1/frz0.3/sc3/identity/h256/do0.3/lrm1.0,,,0.9096945261704988,0.9034506556245687

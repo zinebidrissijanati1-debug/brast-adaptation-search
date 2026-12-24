@@ -1,0 +1,13 @@
+model,vs,metric,mean_diff,ci_low,ci_high,p_value,n_pairs,significant
+Ablation (accuracy-only),ResNet-18 (pretrained),accuracy,-0.006,-0.0201,0.0082,0.3811,15,False
+EfficientNet-B0 (pretrained),ResNet-18 (pretrained),accuracy,-0.0334,-0.0459,-0.0209,0.0001,15,True
+Proposed (adapter search),ResNet-18 (pretrained),accuracy,-0.0063,-0.0185,0.0059,0.2875,15,False
+Ablation (accuracy-only),ResNet-18 (pretrained),auroc,-0.0012,-0.0095,0.0072,0.7714,15,False
+EfficientNet-B0 (pretrained),ResNet-18 (pretrained),auroc,-0.0132,-0.0219,-0.0046,0.0055,15,True
+Proposed (adapter search),ResNet-18 (pretrained),auroc,0.0078,0.0006,0.0149,0.0351,15,True
+Ablation (accuracy-only),ResNet-18 (pretrained),sensitivity_malignant,0.0421,0.0138,0.0705,0.0066,15,True
+EfficientNet-B0 (pretrained),ResNet-18 (pretrained),sensitivity_malignant,0.0543,0.0247,0.084,0.0015,15,True
+Proposed (adapter search),ResNet-18 (pretrained),sensitivity_malignant,0.0361,0.0076,0.0645,0.0165,15,True
+Ablation (accuracy-only),ResNet-18 (pretrained),ece,-0.0431,-0.0634,-0.0229,0.0004,15,True
+EfficientNet-B0 (pretrained),ResNet-18 (pretrained),ece,-0.0253,-0.0366,-0.0139,0.0003,15,True
+Proposed (adapter search),ResNet-18 (pretrained),ece,-0.0102,-0.0246,0.0041,0.1469,15,False

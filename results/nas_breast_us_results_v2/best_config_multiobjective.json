@@ -1,0 +1,11 @@
+{
+  "cfg": {
+    "backbone": "convnext_tiny",
+    "freeze_frac": 0.3,
+    "n_scales": 2,
+    "adapter": "se",
+    "head_hidden": 0,
+    "dropout": 0.1,
+    "backbone_lr_mult": 1.0
+  }
+}

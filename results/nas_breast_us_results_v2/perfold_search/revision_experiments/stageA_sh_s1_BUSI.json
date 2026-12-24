@@ -1,0 +1,1316 @@
+{
+  "n_init": 32,
+  "seed": 1,
+  "pool": [
+    {
+      "backbone": "convnext_tiny",
+      "freeze_frac": 0.0,
+      "n_scales": 2,
+      "adapter": "dilated",
+      "head_hidden": 256,
+      "dropout": 0.3,
+      "backbone_lr_mult": 0.3
+    },
+    {
+      "backbone": "convnext_tiny",
+      "freeze_frac": 0.3,
+      "n_scales": 1,
+      "adapter": "dilated_se",
+      "head_hidden": 0,
+      "dropout": 0.3,
+      "backbone_lr_mult": 0.3
+    },
+    {
+      "backbone": "convnext_tiny",
+      "freeze_frac": 0.0,
+      "n_scales": 2,
+      "adapter": "se",
+      "head_hidden": 256,
+      "dropout": 0.5,
+      "backbone_lr_mult": 0.1
+    },
+    {
+      "backbone": "convnext_tiny",
+      "freeze_frac": 0.6,
+      "n_scales": 2,
+      "adapter": "dilated",
+      "head_hidden": 128,
+      "dropout": 0.1,
+      "backbone_lr_mult": 0.3
+    },
+    {
+      "backbone": "convnext_tiny",
+      "freeze_frac": 0.3,
+      "n_scales": 1,
+      "adapter": "dilated",
+      "head_hidden": 0,
+      "dropout": 0.1,
+      "backbone_lr_mult": 1.0
+    },
+    {
+      "backbone": "convnext_tiny",
+      "freeze_frac": 0.6,
+      "n_scales": 1,
+      "adapter": "identity",
+      "head_hidden": 256,
+      "dropout": 0.1,
+      "backbone_lr_mult": 1.0
+    }
+  ],
+  "history": [
+    {
+      "round": 1,
+      "epochs": 2,
+      "results": [
+        {
+          "cfg": {
+            "backbone": "convnext_tiny",
+            "freeze_frac": 0.3,
+            "n_scales": 1,
+            "adapter": "dilated_se",
+            "head_hidden": 0,
+            "dropout": 0.3,
+            "backbone_lr_mult": 0.3
+          },
+          "metrics": {
+            "accuracy": 0.6803571428571429,
+            "auroc": 0.9003493209259178,
+            "f1": 0.6654205607476635,
+            "sensitivity_malignant": 0.9726775956284153,
+            "specificity_benign": 0.5384615384615384,
+            "ece": 0.09336436539888382,
+            "n": 560
+          },
+          "trainable": 27637730,
+          "epochs": 2
+        },
+        {
+          "cfg": {
+            "backbone": "convnext_tiny",
+            "freeze_frac": 0.6,
+            "n_scales": 2,
+            "adapter": "dilated",
+            "head_hidden": 128,
+            "dropout": 0.1,
+            "backbone_lr_mult": 0.3
+          },
+          "metrics": {
+            "accuracy": 0.825,
+            "auroc": 0.8877099911582671,
+            "f1": 0.7461139896373057,
+            "sensitivity_malignant": 0.7868852459016393,
+            "specificity_benign": 0.843501326259947,
+            "ece": 0.04209195822477341,
+            "n": 560
+          },
+          "trainable": 22358018,
+          "epochs": 2
+        },
+        {
+          "cfg": {
+            "backbone": "convnext_tiny",
+            "freeze_frac": 0.0,
+            "n_scales": 2,
+            "adapter": "se",
+            "head_hidden": 256,
+            "dropout": 0.5,
+            "backbone_lr_mult": 0.1
+          },
+          "metrics": {
+            "accuracy": 0.7964285714285714,
+            "auroc": 0.8837964372164486,
+            "f1": 0.715,
+            "sensitivity_malignant": 0.7814207650273224,
+            "specificity_benign": 0.8037135278514589,
+            "ece": 0.0549793504178524,
+            "n": 560
+          },
+          "trainable": 28299890,
+          "epochs": 2
+        },
+        {
+          "cfg": {
+            "backbone": "convnext_tiny",
+            "freeze_frac": 0.0,
+            "n_scales": 2,
+            "adapter": "dilated",
+            "head_hidden": 256,
+            "dropout": 0.3,
+            "backbone_lr_mult": 0.3
+          },
+          "metrics": {
+            "accuracy": 0.8142857142857143,
+            "auroc": 0.8791436564189532,
+            "f1": 0.7011494252873564,
+            "sensitivity_malignant": 0.6666666666666666,
+            "specificity_benign": 0.8859416445623343,
+            "ece": 0.05258544161915779,
+            "n": 560
+          },
+          "trainable": 28864226,
+          "epochs": 2
+        },
+        {
+          "cfg": {
+            "backbone": "convnext_tiny",
+            "freeze_frac": 0.6,
+            "n_scales": 1,
+            "adapter": "identity",
+            "head_hidden": 256,
+            "dropout": 0.1,
+            "backbone_lr_mult": 1.0
+          },
+          "metrics": {
+            "accuracy": 0.7696428571428572,
+            "auroc": 0.8753460596309663,
+            "f1": 0.6993006993006993,
+            "sensitivity_malignant": 0.819672131147541,
+            "specificity_benign": 0.7453580901856764,
+            "ece": 0.0562673956155777,
+            "n": 560
+          },
+          "trainable": 21657602,
+          "epochs": 2
+        },
+        {
+          "cfg": {
+            "backbone": "efficientnet_b1",
+            "freeze_frac": 0.3,
+            "n_scales": 3,
+            "adapter": "se",
+            "head_hidden": 256,
+            "dropout": 0.5,
+            "backbone_lr_mult": 0.3
+          },
+          "metrics": {
+            "accuracy": 0.7839285714285714,
+            "auroc": 0.8631560638344131,
+            "f1": 0.6824146981627297,
+            "sensitivity_malignant": 0.7103825136612022,
+            "specificity_benign": 0.8196286472148541,
+            "ece": 0.047381673008203506,
+            "n": 560
+          },
+          "trainable": 6175241,
+          "epochs": 2
+        },
+        {
+          "cfg": {
+            "backbone": "convnext_tiny",
+            "freeze_frac": 0.9,
+            "n_scales": 2,
+            "adapter": "dilated_se",
+            "head_hidden": 128,
+            "dropout": 0.1,
+            "backbone_lr_mult": 1.0
+          },
+          "metrics": {
+            "accuracy": 0.8071428571428572,
+            "auroc": 0.8626632459306286,
+            "f1": 0.6538461538461539,
+            "sensitivity_malignant": 0.5573770491803278,
+            "specificity_benign": 0.9283819628647215,
+            "ece": 0.043863311409950256,
+            "n": 560
+          },
+          "trainable": 10609682,
+          "epochs": 2
+        },
+        {
+          "cfg": {
+            "backbone": "mobilenetv3_large_100",
+            "freeze_frac": 0.6,
+            "n_scales": 2,
+            "adapter": "dilated_se",
+            "head_hidden": 0,
+            "dropout": 0.1,
+            "backbone_lr_mult": 0.3
+          },
+          "metrics": {
+            "accuracy": 0.7535714285714286,
+            "auroc": 0.8456320389616038,
+            "f1": 0.6698564593301436,
+            "sensitivity_malignant": 0.7650273224043715,
+            "specificity_benign": 0.7480106100795756,
+            "ece": 0.05026170238852501,
+            "n": 560
+          },
+          "trainable": 3962832,
+          "epochs": 2
+        },
+        {
+          "cfg": {
+            "backbone": "resnet18",
+            "freeze_frac": 0.3,
+            "n_scales": 2,
+            "adapter": "dilated_se",
+            "head_hidden": 256,
+            "dropout": 0.1,
+            "backbone_lr_mult": 1.0
+          },
+          "metrics": {
+            "accuracy": 0.7553571428571428,
+            "auroc": 0.8436607673464654,
+            "f1": 0.654911838790932,
+            "sensitivity_malignant": 0.7103825136612022,
+            "specificity_benign": 0.7771883289124668,
+            "ece": 0.06009747460484505,
+            "n": 560
+          },
+          "trainable": 11561314,
+          "epochs": 2
+        },
+        {
+          "cfg": {
+            "backbone": "mobilenetv3_large_100",
+            "freeze_frac": 0.3,
+            "n_scales": 3,
+            "adapter": "identity",
+            "head_hidden": 128,
+            "dropout": 0.5,
+            "backbone_lr_mult": 1.0
+          },
+          "metrics": {
+            "accuracy": 0.7785714285714286,
+            "auroc": 0.8365583916742763,
+            "f1": 0.671957671957672,
+            "sensitivity_malignant": 0.6939890710382514,
+            "specificity_benign": 0.8196286472148541,
+            "ece": 0.04349232465028763,
+            "n": 560
+          },
+          "trainable": 3074626,
+          "epochs": 2
+        },
+        {
+          "cfg": {
+            "backbone": "resnet34",
+            "freeze_frac": 0.3,
+            "n_scales": 3,
+            "adapter": "dilated_se",
+            "head_hidden": 128,
+            "dropout": 0.3,
+            "backbone_lr_mult": 1.0
+          },
+          "metrics": {
+            "accuracy": 0.7464285714285714,
+            "auroc": 0.8328477627516632,
+            "f1": 0.6728110599078341,
+            "sensitivity_malignant": 0.7978142076502732,
+            "specificity_benign": 0.7214854111405835,
+            "ece": 0.04482600837945938,
+            "n": 560
+          },
+          "trainable": 21231474,
+          "epochs": 2
+        },
+        {
+          "cfg": {
+            "backbone": "efficientnet_b0",
+            "freeze_frac": 0.9,
+            "n_scales": 3,
+            "adapter": "se",
+            "head_hidden": 256,
+            "dropout": 0.3,
+            "backbone_lr_mult": 0.3
+          },
+          "metrics": {
+            "accuracy": 0.7464285714285714,
+            "auroc": 0.8328187734632054,
+            "f1": 0.6502463054187192,
+            "sensitivity_malignant": 0.7213114754098361,
+            "specificity_benign": 0.7586206896551724,
+            "ece": 0.05568752437829971,
+            "n": 560
+          },
+          "trainable": 1203013,
+          "epochs": 2
+        },
+        {
+          "cfg": {
+            "backbone": "efficientnet_b0",
+            "freeze_frac": 0.9,
+            "n_scales": 1,
+            "adapter": "identity",
+            "head_hidden": 128,
+            "dropout": 0.1,
+            "backbone_lr_mult": 0.3
+          },
+          "metrics": {
+            "accuracy": 0.7607142857142857,
+            "auroc": 0.8290646606079054,
+            "f1": 0.6715686274509803,
+            "sensitivity_malignant": 0.7486338797814208,
+            "specificity_benign": 0.76657824933687,
+            "ece": 0.04430527985095978,
+            "n": 560
+          },
+          "trainable": 1093090,
+          "epochs": 2
+        },
+        {
+          "cfg": {
+            "backbone": "efficientnet_b1",
+            "freeze_frac": 0.0,
+            "n_scales": 1,
+            "adapter": "se",
+            "head_hidden": 128,
+            "dropout": 0.5,
+            "backbone_lr_mult": 0.1
+          },
+          "metrics": {
+            "accuracy": 0.7464285714285714,
+            "auroc": 0.8273397979446595,
+            "f1": 0.6586538461538461,
+            "sensitivity_malignant": 0.7486338797814208,
+            "specificity_benign": 0.7453580901856764,
+            "ece": 0.045984573662281036,
+            "n": 560
+          },
+          "trainable": 6168330,
+          "epochs": 2
+        },
+        {
+          "cfg": {
+            "backbone": "convnext_tiny",
+            "freeze_frac": 0.3,
+            "n_scales": 1,
+            "adapter": "dilated",
+            "head_hidden": 0,
+            "dropout": 0.1,
+            "backbone_lr_mult": 1.0
+          },
+          "metrics": {
+            "accuracy": 0.7392857142857143,
+            "auroc": 0.8241219869258309,
+            "f1": 0.6540284360189573,
+            "sensitivity_malignant": 0.7540983606557377,
+            "specificity_benign": 0.7320954907161804,
+            "ece": 0.07536401599645615,
+            "n": 560
+          },
+          "trainable": 27489410,
+          "epochs": 2
+        },
+        {
+          "cfg": {
+            "backbone": "efficientnet_b1",
+            "freeze_frac": 0.0,
+            "n_scales": 2,
+            "adapter": "dilated",
+            "head_hidden": 256,
+            "dropout": 0.5,
+            "backbone_lr_mult": 0.1
+          },
+          "metrics": {
+            "accuracy": 0.75,
+            "auroc": 0.8236146743778173,
+            "f1": 0.6551724137931034,
+            "sensitivity_malignant": 0.726775956284153,
+            "specificity_benign": 0.7612732095490716,
+            "ece": 0.041276294738054276,
+            "n": 560
+          },
+          "trainable": 6332082,
+          "epochs": 2
+        },
+        {
+          "cfg": {
+            "backbone": "convnext_tiny",
+            "freeze_frac": 0.0,
+            "n_scales": 1,
+            "adapter": "se",
+            "head_hidden": 0,
+            "dropout": 0.5,
+            "backbone_lr_mult": 0.3
+          },
+          "metrics": {
+            "accuracy": 0.7589285714285714,
+            "auroc": 0.8234697279355278,
+            "f1": 0.6633416458852868,
+            "sensitivity_malignant": 0.726775956284153,
+            "specificity_benign": 0.7745358090185677,
+            "ece": 0.060977231711149216,
+            "n": 560
+          },
+          "trainable": 27968450,
+          "epochs": 2
+        },
+        {
+          "cfg": {
+            "backbone": "resnet50",
+            "freeze_frac": 0.6,
+            "n_scales": 3,
+            "adapter": "se",
+            "head_hidden": 0,
+            "dropout": 0.3,
+            "backbone_lr_mult": 1.0
+          },
+          "metrics": {
+            "accuracy": 0.7303571428571428,
+            "auroc": 0.8219188010030293,
+            "f1": 0.6560364464692483,
+            "sensitivity_malignant": 0.7868852459016393,
+            "specificity_benign": 0.7029177718832891,
+            "ece": 0.05002976953983307,
+            "n": 560
+          },
+          "trainable": 20558530,
+          "epochs": 2
+        },
+        {
+          "cfg": {
+            "backbone": "resnet50",
+            "freeze_frac": 0.0,
+            "n_scales": 2,
+            "adapter": "identity",
+            "head_hidden": 128,
+            "dropout": 0.3,
+            "backbone_lr_mult": 0.3
+          },
+          "metrics": {
+            "accuracy": 0.7267857142857143,
+            "auroc": 0.8205418098012783,
+            "f1": 0.6450116009280742,
+            "sensitivity_malignant": 0.7595628415300546,
+            "specificity_benign": 0.7108753315649867,
+            "ece": 0.061390023678541183,
+            "n": 560
+          },
+          "trainable": 23901634,
+          "epochs": 2
+        },
+        {
+          "cfg": {
+            "backbone": "resnet34",
+            "freeze_frac": 0.3,
+            "n_scales": 3,
+            "adapter": "dilated_se",
+            "head_hidden": 256,
+            "dropout": 0.1,
+            "backbone_lr_mult": 0.3
+          },
+          "metrics": {
+            "accuracy": 0.7482142857142857,
+            "auroc": 0.8192807757533591,
+            "f1": 0.6466165413533834,
+            "sensitivity_malignant": 0.7049180327868853,
+            "specificity_benign": 0.7692307692307693,
+            "ece": 0.058594219386577606,
+            "n": 560
+          },
+          "trainable": 21346546,
+          "epochs": 2
+        },
+        {
+          "cfg": {
+            "backbone": "convnext_tiny",
+            "freeze_frac": 0.3,
+            "n_scales": 2,
+            "adapter": "se",
+            "head_hidden": 256,
+            "dropout": 0.3,
+            "backbone_lr_mult": 1.0
+          },
+          "metrics": {
+            "accuracy": 0.7535714285714286,
+            "auroc": 0.8185415488976824,
+            "f1": 0.6567164179104478,
+            "sensitivity_malignant": 0.7213114754098361,
+            "specificity_benign": 0.7692307692307693,
+            "ece": 0.0481528639793396,
+            "n": 560
+          },
+          "trainable": 27370898,
+          "epochs": 2
+        },
+        {
+          "cfg": {
+            "backbone": "efficientnet_b0",
+            "freeze_frac": 0.6,
+            "n_scales": 1,
+            "adapter": "dilated",
+            "head_hidden": 128,
+            "dropout": 0.3,
+            "backbone_lr_mult": 0.1
+          },
+          "metrics": {
+            "accuracy": 0.7571428571428571,
+            "auroc": 0.8151787914365642,
+            "f1": 0.6565656565656566,
+            "sensitivity_malignant": 0.7103825136612022,
+            "specificity_benign": 0.7798408488063661,
+            "ece": 0.039715174585580826,
+            "n": 560
+          },
+          "trainable": 3194422,
+          "epochs": 2
+        },
+        {
+          "cfg": {
+            "backbone": "resnet18",
+            "freeze_frac": 0.9,
+            "n_scales": 2,
+            "adapter": "dilated",
+            "head_hidden": 256,
+            "dropout": 0.1,
+            "backbone_lr_mult": 0.3
+          },
+          "metrics": {
+            "accuracy": 0.775,
+            "auroc": 0.8138452841675001,
+            "f1": 0.6204819277108434,
+            "sensitivity_malignant": 0.5628415300546448,
+            "specificity_benign": 0.8779840848806366,
+            "ece": 0.028457941487431526,
+            "n": 560
+          },
+          "trainable": 5254146,
+          "epochs": 2
+        },
+        {
+          "cfg": {
+            "backbone": "resnet50",
+            "freeze_frac": 0.0,
+            "n_scales": 3,
+            "adapter": "se",
+            "head_hidden": 0,
+            "dropout": 0.5,
+            "backbone_lr_mult": 0.1
+          },
+          "metrics": {
+            "accuracy": 0.7642857142857142,
+            "auroc": 0.808409792581641,
+            "f1": 0.6451612903225806,
+            "sensitivity_malignant": 0.6557377049180327,
+            "specificity_benign": 0.8169761273209549,
+            "ece": 0.04086712375283241,
+            "n": 560
+          },
+          "trainable": 24895490,
+          "epochs": 2
+        },
+        {
+          "cfg": {
+            "backbone": "resnet34",
+            "freeze_frac": 0.0,
+            "n_scales": 2,
+            "adapter": "identity",
+            "head_hidden": 128,
+            "dropout": 0.1,
+            "backbone_lr_mult": 0.3
+          },
+          "metrics": {
+            "accuracy": 0.7553571428571428,
+            "auroc": 0.8065109941876476,
+            "f1": 0.6600496277915633,
+            "sensitivity_malignant": 0.726775956284153,
+            "specificity_benign": 0.7692307692307693,
+            "ece": 0.08063928782939911,
+            "n": 560
+          },
+          "trainable": 21383362,
+          "epochs": 2
+        },
+        {
+          "cfg": {
+            "backbone": "densenet121",
+            "freeze_frac": 0.9,
+            "n_scales": 3,
+            "adapter": "identity",
+            "head_hidden": 0,
+            "dropout": 0.5,
+            "backbone_lr_mult": 0.1
+          },
+          "metrics": {
+            "accuracy": 0.725,
+            "auroc": 0.8032207099476742,
+            "f1": 0.6401869158878505,
+            "sensitivity_malignant": 0.7486338797814208,
+            "specificity_benign": 0.713527851458886,
+            "ece": 0.047065332531929016,
+            "n": 560
+          },
+          "trainable": 940418,
+          "epochs": 2
+        },
+        {
+          "cfg": {
+            "backbone": "efficientnet_b0",
+            "freeze_frac": 0.9,
+            "n_scales": 1,
+            "adapter": "dilated",
+            "head_hidden": 0,
+            "dropout": 0.3,
+            "backbone_lr_mult": 0.1
+          },
+          "metrics": {
+            "accuracy": 0.7178571428571429,
+            "auroc": 0.800278297169196,
+            "f1": 0.6291079812206573,
+            "sensitivity_malignant": 0.73224043715847,
+            "specificity_benign": 0.7108753315649867,
+            "ece": 0.05262928456068039,
+            "n": 560
+          },
+          "trainable": 1158306,
+          "epochs": 2
+        },
+        {
+          "cfg": {
+            "backbone": "resnet34",
+            "freeze_frac": 0.3,
+            "n_scales": 2,
+            "adapter": "se",
+            "head_hidden": 0,
+            "dropout": 0.1,
+            "backbone_lr_mult": 0.1
+          },
+          "metrics": {
+            "accuracy": 0.7089285714285715,
+            "auroc": 0.8000608775057616,
+            "f1": 0.6270022883295194,
+            "sensitivity_malignant": 0.7486338797814208,
+            "specificity_benign": 0.6896551724137931,
+            "ece": 0.06008441373705864,
+            "n": 560
+          },
+          "trainable": 20759778,
+          "epochs": 2
+        },
+        {
+          "cfg": {
+            "backbone": "densenet121",
+            "freeze_frac": 0.9,
+            "n_scales": 1,
+            "adapter": "se",
+            "head_hidden": 0,
+            "dropout": 0.1,
+            "backbone_lr_mult": 0.1
+          },
+          "metrics": {
+            "accuracy": 0.6928571428571428,
+            "auroc": 0.7868127726804945,
+            "f1": 0.6211453744493393,
+            "sensitivity_malignant": 0.7704918032786885,
+            "specificity_benign": 0.6551724137931034,
+            "ece": 0.06821581721305847,
+            "n": 560
+          },
+          "trainable": 1200642,
+          "epochs": 2
+        },
+        {
+          "cfg": {
+            "backbone": "convnext_tiny",
+            "freeze_frac": 0.0,
+            "n_scales": 3,
+            "adapter": "dilated",
+            "head_hidden": 128,
+            "dropout": 0.3,
+            "backbone_lr_mult": 1.0
+          },
+          "metrics": {
+            "accuracy": 0.6946428571428571,
+            "auroc": 0.7800582684698003,
+            "f1": 0.6290672451193059,
+            "sensitivity_malignant": 0.7923497267759563,
+            "specificity_benign": 0.6472148541114059,
+            "ece": 0.10330142825841904,
+            "n": 560
+          },
+          "trainable": 28779938,
+          "epochs": 2
+        },
+        {
+          "cfg": {
+            "backbone": "resnet18",
+            "freeze_frac": 0.9,
+            "n_scales": 1,
+            "adapter": "se",
+            "head_hidden": 256,
+            "dropout": 0.5,
+            "backbone_lr_mult": 1.0
+          },
+          "metrics": {
+            "accuracy": 0.7035714285714286,
+            "auroc": 0.7752170572973286,
+            "f1": 0.6227272727272727,
+            "sensitivity_malignant": 0.7486338797814208,
+            "specificity_benign": 0.6816976127320955,
+            "ece": 0.04954303056001663,
+            "n": 560
+          },
+          "trainable": 4918594,
+          "epochs": 2
+        },
+        {
+          "cfg": {
+            "backbone": "resnet18",
+            "freeze_frac": 0.0,
+            "n_scales": 1,
+            "adapter": "identity",
+            "head_hidden": 128,
+            "dropout": 0.5,
+            "backbone_lr_mult": 0.1
+          },
+          "metrics": {
+            "accuracy": 0.7071428571428572,
+            "auroc": 0.7688249191923584,
+            "f1": 0.6186046511627907,
+            "sensitivity_malignant": 0.726775956284153,
+            "specificity_benign": 0.6976127320954907,
+            "ece": 0.08949011564254761,
+            "n": 560
+          },
+          "trainable": 11242434,
+          "epochs": 2
+        }
+      ],
+      "kept": 16
+    },
+    {
+      "round": 2,
+      "epochs": 4,
+      "results": [
+        {
+          "cfg": {
+            "backbone": "convnext_tiny",
+            "freeze_frac": 0.0,
+            "n_scales": 2,
+            "adapter": "dilated",
+            "head_hidden": 256,
+            "dropout": 0.3,
+            "backbone_lr_mult": 0.3
+          },
+          "metrics": {
+            "accuracy": 0.7964285714285714,
+            "auroc": 0.9088866663767737,
+            "f1": 0.740909090909091,
+            "sensitivity_malignant": 0.8907103825136612,
+            "specificity_benign": 0.7506631299734748,
+            "ece": 0.047765400260686874,
+            "n": 560
+          },
+          "trainable": 28864226,
+          "epochs": 4
+        },
+        {
+          "cfg": {
+            "backbone": "convnext_tiny",
+            "freeze_frac": 0.3,
+            "n_scales": 1,
+            "adapter": "dilated_se",
+            "head_hidden": 0,
+            "dropout": 0.3,
+            "backbone_lr_mult": 0.3
+          },
+          "metrics": {
+            "accuracy": 0.8464285714285714,
+            "auroc": 0.9058427910886927,
+            "f1": 0.7736842105263158,
+            "sensitivity_malignant": 0.8032786885245902,
+            "specificity_benign": 0.8673740053050398,
+            "ece": 0.04426804929971695,
+            "n": 560
+          },
+          "trainable": 27637730,
+          "epochs": 4
+        },
+        {
+          "cfg": {
+            "backbone": "convnext_tiny",
+            "freeze_frac": 0.0,
+            "n_scales": 2,
+            "adapter": "se",
+            "head_hidden": 256,
+            "dropout": 0.5,
+            "backbone_lr_mult": 0.1
+          },
+          "metrics": {
+            "accuracy": 0.8142857142857143,
+            "auroc": 0.9019292371468743,
+            "f1": 0.748792270531401,
+            "sensitivity_malignant": 0.8469945355191257,
+            "specificity_benign": 0.7984084880636605,
+            "ece": 0.043182626366615295,
+            "n": 560
+          },
+          "trainable": 28299890,
+          "epochs": 4
+        },
+        {
+          "cfg": {
+            "backbone": "convnext_tiny",
+            "freeze_frac": 0.6,
+            "n_scales": 2,
+            "adapter": "dilated",
+            "head_hidden": 128,
+            "dropout": 0.1,
+            "backbone_lr_mult": 0.3
+          },
+          "metrics": {
+            "accuracy": 0.8196428571428571,
+            "auroc": 0.8991462654549145,
+            "f1": 0.7430025445292621,
+            "sensitivity_malignant": 0.7978142076502732,
+            "specificity_benign": 0.830238726790451,
+            "ece": 0.03540327027440071,
+            "n": 560
+          },
+          "trainable": 22358018,
+          "epochs": 4
+        },
+        {
+          "cfg": {
+            "backbone": "convnext_tiny",
+            "freeze_frac": 0.6,
+            "n_scales": 1,
+            "adapter": "identity",
+            "head_hidden": 256,
+            "dropout": 0.1,
+            "backbone_lr_mult": 1.0
+          },
+          "metrics": {
+            "accuracy": 0.8285714285714286,
+            "auroc": 0.8937397631575132,
+            "f1": 0.7419354838709677,
+            "sensitivity_malignant": 0.7540983606557377,
+            "specificity_benign": 0.8647214854111406,
+            "ece": 0.04598665609955788,
+            "n": 560
+          },
+          "trainable": 21657602,
+          "epochs": 4
+        },
+        {
+          "cfg": {
+            "backbone": "efficientnet_b1",
+            "freeze_frac": 0.3,
+            "n_scales": 3,
+            "adapter": "se",
+            "head_hidden": 256,
+            "dropout": 0.5,
+            "backbone_lr_mult": 0.3
+          },
+          "metrics": {
+            "accuracy": 0.8,
+            "auroc": 0.8909857807540114,
+            "f1": 0.7281553398058253,
+            "sensitivity_malignant": 0.819672131147541,
+            "specificity_benign": 0.7904509283819628,
+            "ece": 0.06773409992456436,
+            "n": 560
+          },
+          "trainable": 6175241,
+          "epochs": 4
+        },
+        {
+          "cfg": {
+            "backbone": "convnext_tiny",
+            "freeze_frac": 0.3,
+            "n_scales": 1,
+            "adapter": "dilated",
+            "head_hidden": 0,
+            "dropout": 0.1,
+            "backbone_lr_mult": 1.0
+          },
+          "metrics": {
+            "accuracy": 0.7785714285714286,
+            "auroc": 0.874780768506037,
+            "f1": 0.7142857142857143,
+            "sensitivity_malignant": 0.8469945355191257,
+            "specificity_benign": 0.7453580901856764,
+            "ece": 0.04346923530101776,
+            "n": 560
+          },
+          "trainable": 27489410,
+          "epochs": 4
+        },
+        {
+          "cfg": {
+            "backbone": "convnext_tiny",
+            "freeze_frac": 0.9,
+            "n_scales": 2,
+            "adapter": "dilated_se",
+            "head_hidden": 128,
+            "dropout": 0.1,
+            "backbone_lr_mult": 1.0
+          },
+          "metrics": {
+            "accuracy": 0.8232142857142857,
+            "auroc": 0.8731863576408516,
+            "f1": 0.7226890756302521,
+            "sensitivity_malignant": 0.7049180327868853,
+            "specificity_benign": 0.8806366047745358,
+            "ece": 0.03604332357645035,
+            "n": 560
+          },
+          "trainable": 10609682,
+          "epochs": 4
+        },
+        {
+          "cfg": {
+            "backbone": "resnet34",
+            "freeze_frac": 0.3,
+            "n_scales": 3,
+            "adapter": "dilated_se",
+            "head_hidden": 128,
+            "dropout": 0.3,
+            "backbone_lr_mult": 1.0
+          },
+          "metrics": {
+            "accuracy": 0.7964285714285714,
+            "auroc": 0.8702729341508314,
+            "f1": 0.7164179104477612,
+            "sensitivity_malignant": 0.7868852459016393,
+            "specificity_benign": 0.8010610079575596,
+            "ece": 0.04409901052713394,
+            "n": 560
+          },
+          "trainable": 21231474,
+          "epochs": 4
+        },
+        {
+          "cfg": {
+            "backbone": "resnet18",
+            "freeze_frac": 0.3,
+            "n_scales": 2,
+            "adapter": "dilated_se",
+            "head_hidden": 256,
+            "dropout": 0.1,
+            "backbone_lr_mult": 1.0
+          },
+          "metrics": {
+            "accuracy": 0.7964285714285714,
+            "auroc": 0.8688959429490803,
+            "f1": 0.6918918918918919,
+            "sensitivity_malignant": 0.6994535519125683,
+            "specificity_benign": 0.843501326259947,
+            "ece": 0.028041072189807892,
+            "n": 560
+          },
+          "trainable": 11561314,
+          "epochs": 4
+        },
+        {
+          "cfg": {
+            "backbone": "mobilenetv3_large_100",
+            "freeze_frac": 0.3,
+            "n_scales": 3,
+            "adapter": "identity",
+            "head_hidden": 128,
+            "dropout": 0.5,
+            "backbone_lr_mult": 1.0
+          },
+          "metrics": {
+            "accuracy": 0.8,
+            "auroc": 0.8600831992578744,
+            "f1": 0.7128205128205128,
+            "sensitivity_malignant": 0.7595628415300546,
+            "specificity_benign": 0.8196286472148541,
+            "ece": 0.053830087184906006,
+            "n": 560
+          },
+          "trainable": 3074626,
+          "epochs": 4
+        },
+        {
+          "cfg": {
+            "backbone": "mobilenetv3_large_100",
+            "freeze_frac": 0.6,
+            "n_scales": 2,
+            "adapter": "dilated_se",
+            "head_hidden": 0,
+            "dropout": 0.1,
+            "backbone_lr_mult": 0.3
+          },
+          "metrics": {
+            "accuracy": 0.7803571428571429,
+            "auroc": 0.8542998362105203,
+            "f1": 0.6870229007633588,
+            "sensitivity_malignant": 0.7377049180327869,
+            "specificity_benign": 0.8010610079575596,
+            "ece": 0.05177014693617821,
+            "n": 560
+          },
+          "trainable": 3962832,
+          "epochs": 4
+        },
+        {
+          "cfg": {
+            "backbone": "efficientnet_b1",
+            "freeze_frac": 0.0,
+            "n_scales": 1,
+            "adapter": "se",
+            "head_hidden": 128,
+            "dropout": 0.5,
+            "backbone_lr_mult": 0.1
+          },
+          "metrics": {
+            "accuracy": 0.7642857142857142,
+            "auroc": 0.8441970691829368,
+            "f1": 0.6716417910447762,
+            "sensitivity_malignant": 0.7377049180327869,
+            "specificity_benign": 0.7771883289124668,
+            "ece": 0.044538464397192,
+            "n": 560
+          },
+          "trainable": 6168330,
+          "epochs": 4
+        },
+        {
+          "cfg": {
+            "backbone": "efficientnet_b1",
+            "freeze_frac": 0.0,
+            "n_scales": 2,
+            "adapter": "dilated",
+            "head_hidden": 256,
+            "dropout": 0.5,
+            "backbone_lr_mult": 0.1
+          },
+          "metrics": {
+            "accuracy": 0.7232142857142857,
+            "auroc": 0.8398776652027076,
+            "f1": 0.6453089244851259,
+            "sensitivity_malignant": 0.7704918032786885,
+            "specificity_benign": 0.7002652519893899,
+            "ece": 0.0725400447845459,
+            "n": 560
+          },
+          "trainable": 6332082,
+          "epochs": 4
+        },
+        {
+          "cfg": {
+            "backbone": "efficientnet_b0",
+            "freeze_frac": 0.9,
+            "n_scales": 3,
+            "adapter": "se",
+            "head_hidden": 256,
+            "dropout": 0.3,
+            "backbone_lr_mult": 0.3
+          },
+          "metrics": {
+            "accuracy": 0.7517857142857143,
+            "auroc": 0.8359641112608891,
+            "f1": 0.6634382566585957,
+            "sensitivity_malignant": 0.7486338797814208,
+            "specificity_benign": 0.753315649867374,
+            "ece": 0.06791627407073975,
+            "n": 560
+          },
+          "trainable": 1203013,
+          "epochs": 4
+        },
+        {
+          "cfg": {
+            "backbone": "efficientnet_b0",
+            "freeze_frac": 0.9,
+            "n_scales": 1,
+            "adapter": "identity",
+            "head_hidden": 128,
+            "dropout": 0.1,
+            "backbone_lr_mult": 0.3
+          },
+          "metrics": {
+            "accuracy": 0.7571428571428571,
+            "auroc": 0.8171500630517023,
+            "f1": 0.6476683937823834,
+            "sensitivity_malignant": 0.6830601092896175,
+            "specificity_benign": 0.7931034482758621,
+            "ece": 0.06061298027634621,
+            "n": 560
+          },
+          "trainable": 1093090,
+          "epochs": 4
+        }
+      ],
+      "kept": 8
+    },
+    {
+      "round": 3,
+      "epochs": 8,
+      "results": [
+        {
+          "cfg": {
+            "backbone": "convnext_tiny",
+            "freeze_frac": 0.0,
+            "n_scales": 2,
+            "adapter": "dilated",
+            "head_hidden": 256,
+            "dropout": 0.3,
+            "backbone_lr_mult": 0.3
+          },
+          "metrics": {
+            "accuracy": 0.8321428571428572,
+            "auroc": 0.9151628473279123,
+            "f1": 0.7577319587628866,
+            "sensitivity_malignant": 0.8032786885245902,
+            "specificity_benign": 0.8461538461538461,
+            "ece": 0.03907059133052826,
+            "n": 560
+          },
+          "trainable": 28864226,
+          "epochs": 8
+        },
+        {
+          "cfg": {
+            "backbone": "convnext_tiny",
+            "freeze_frac": 0.3,
+            "n_scales": 1,
+            "adapter": "dilated_se",
+            "head_hidden": 0,
+            "dropout": 0.3,
+            "backbone_lr_mult": 0.3
+          },
+          "metrics": {
+            "accuracy": 0.8392857142857143,
+            "auroc": 0.9106260236842487,
+            "f1": 0.7643979057591623,
+            "sensitivity_malignant": 0.7978142076502732,
+            "specificity_benign": 0.8594164456233422,
+            "ece": 0.0358487032353878,
+            "n": 560
+          },
+          "trainable": 27637730,
+          "epochs": 8
+        },
+        {
+          "cfg": {
+            "backbone": "convnext_tiny",
+            "freeze_frac": 0.0,
+            "n_scales": 2,
+            "adapter": "se",
+            "head_hidden": 256,
+            "dropout": 0.5,
+            "backbone_lr_mult": 0.1
+          },
+          "metrics": {
+            "accuracy": 0.8285714285714286,
+            "auroc": 0.9104520879535012,
+            "f1": 0.7446808510638298,
+            "sensitivity_malignant": 0.7650273224043715,
+            "specificity_benign": 0.8594164456233422,
+            "ece": 0.0589178241789341,
+            "n": 560
+          },
+          "trainable": 28299890,
+          "epochs": 8
+        },
+        {
+          "cfg": {
+            "backbone": "convnext_tiny",
+            "freeze_frac": 0.6,
+            "n_scales": 2,
+            "adapter": "dilated",
+            "head_hidden": 128,
+            "dropout": 0.1,
+            "backbone_lr_mult": 0.3
+          },
+          "metrics": {
+            "accuracy": 0.8303571428571429,
+            "auroc": 0.9020306996564769,
+            "f1": 0.7353760445682451,
+            "sensitivity_malignant": 0.7213114754098361,
+            "specificity_benign": 0.883289124668435,
+            "ece": 0.06859622895717621,
+            "n": 560
+          },
+          "trainable": 22358018,
+          "epochs": 8
+        },
+        {
+          "cfg": {
+            "backbone": "convnext_tiny",
+            "freeze_frac": 0.3,
+            "n_scales": 1,
+            "adapter": "dilated",
+            "head_hidden": 0,
+            "dropout": 0.1,
+            "backbone_lr_mult": 1.0
+          },
+          "metrics": {
+            "accuracy": 0.8285714285714286,
+            "auroc": 0.8989288457914801,
+            "f1": 0.7525773195876289,
+            "sensitivity_malignant": 0.7978142076502732,
+            "specificity_benign": 0.843501326259947,
+            "ece": 0.027643494307994843,
+            "n": 560
+          },
+          "trainable": 27489410,
+          "epochs": 8
+        },
+        {
+          "cfg": {
+            "backbone": "convnext_tiny",
+            "freeze_frac": 0.6,
+            "n_scales": 1,
+            "adapter": "identity",
+            "head_hidden": 256,
+            "dropout": 0.1,
+            "backbone_lr_mult": 1.0
+          },
+          "metrics": {
+            "accuracy": 0.8357142857142857,
+            "auroc": 0.8873331304083141,
+            "f1": 0.7430167597765364,
+            "sensitivity_malignant": 0.726775956284153,
+            "specificity_benign": 0.8885941644562334,
+            "ece": 0.055680252611637115,
+            "n": 560
+          },
+          "trainable": 21657602,
+          "epochs": 8
+        },
+        {
+          "cfg": {
+            "backbone": "efficientnet_b1",
+            "freeze_frac": 0.3,
+            "n_scales": 3,
+            "adapter": "se",
+            "head_hidden": 256,
+            "dropout": 0.5,
+            "backbone_lr_mult": 0.3
+          },
+          "metrics": {
+            "accuracy": 0.8107142857142857,
+            "auroc": 0.8847095998028729,
+            "f1": 0.7150537634408602,
+            "sensitivity_malignant": 0.726775956284153,
+            "specificity_benign": 0.8514588859416445,
+            "ece": 0.07833361625671387,
+            "n": 560
+          },
+          "trainable": 6175241,
+          "epochs": 8
+        },
+        {
+          "cfg": {
+            "backbone": "convnext_tiny",
+            "freeze_frac": 0.9,
+            "n_scales": 2,
+            "adapter": "dilated_se",
+            "head_hidden": 128,
+            "dropout": 0.1,
+            "backbone_lr_mult": 1.0
+          },
+          "metrics": {
+            "accuracy": 0.8125,
+            "auroc": 0.8620109869403254,
+            "f1": 0.7058823529411765,
+            "sensitivity_malignant": 0.6885245901639344,
+            "specificity_benign": 0.8726790450928382,
+            "ece": 0.0752825140953064,
+            "n": 560
+          },
+          "trainable": 10609682,
+          "epochs": 8
+        }
+      ],
+      "kept": 6
+    }
+  ],
+  "completed_round": 3
+}

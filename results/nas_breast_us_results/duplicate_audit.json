@@ -1,0 +1,26 @@
+{
+  "summary": {
+    "0.99": {
+      "pairs": 2,
+      "cross_cohort": 0
+    },
+    "0.97": {
+      "pairs": 12,
+      "cross_cohort": 0
+    },
+    "0.95": {
+      "pairs": 29,
+      "cross_cohort": 0
+    },
+    "0.9": {
+      "pairs": 76,
+      "cross_cohort": 2
+    }
+  },
+  "n_clusters": 22,
+  "n_images": 49,
+  "per_cohort": {
+    "BUSI": 49
+  },
+  "cluster_threshold": 0.95
+}
